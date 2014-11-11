@@ -3,7 +3,7 @@
 Spielmodi:
 - Freier Editor: Alle Spielelemente frei anordnen und dann Programm abspielen
 - Editor mit Zielvorgabe: Einige Elemente sind schon platziert und (begrenzte Menge von) Spielelemente(n) anordnen, um ein bestimmtes Endresultat zu erhalten
-- Resultat bestimmen: Gegeben sind angeordnete Elemente, Ziel ist das Resultat zu bestimmen (mit oder ohne Multiple Choice)
+- Resultat bestimmen: Gegeben sind angeordnete Elemente, Ziel ist es das Resultat zu bestimmen (mit und ohne Multiple Choice (pro Level schwieriger))
 
 Spielelemente:
 - Lambda Abstraktion (Schlange, Lamm, Krokodil, ...)
@@ -23,5 +23,5 @@ Gamification:
 - Accounts/ Profile
 - Achievements
 - Avatar
-- Belohnung für Lösen eines Levels (z.B. Münzen, eintauschbar gegen Witze/ Random Facts?)
+- Belohnung für Lösen eines Levels (z.B. Münzen, eintauschbar gegen Witze/ Random Facts?, nächster Level)
 - Sounds: Bei Drag&Drop von Spielelementen, nach erolgreichem Abschluss des Levels, im Konversionsmodus (beim Fressen, beim Ersetzen von Eiern etc)
