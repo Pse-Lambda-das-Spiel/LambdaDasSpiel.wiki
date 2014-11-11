@@ -1,1 +1,18 @@
 ---------------------------------------Hier könnt Ihr eure Ideen schreiben--------------------------------------
+
+Spielmodi:
+- Freier Editor: Alle Spielelemente frei anordnen und dann Programm abspielen
+- Editor mit Zielvorgabe: Einige Elemente sind schon platziert und (begrenzte Menge von) Spielelemente(n) anordnen, um ein bestimmtes Endresultat zu erhalten
+- Resultat bestimmen: Gegeben sind angeordnete Elemente, Ziel ist das Resultat zu bestimmen (mit oder ohne Multiple Choice)
+
+Spielelemente:
+- Lambda Abstraktion (Schlange, Lamm, Krokodil, ...)
+- Variable (Edelstein, Ei, ...)
+
+Optionen:
+- Option für Farbenblinde: Andere Darstellung der Farben von Spielelementen
+- Lehreroption: Anzeigen des richtigen Lambda-Terms unter einem Level oder beim Abspielen des Levels
+
+Logische Blöcke:
+- Editor: Hier werden Spielelemente angezeigt, hinzugefügt, verschoben, gelöscht, umgefärbt
+- Konversionsmodus: Hier wird ein Ergebnis des Editors genommen und per Beta-Konversion in einen minimalen Term umgewandelt. Dabei kann man verschiedene Reduktions-Strategien anwenden (Wikipedia: Reduction Strategy/ Evaluation Strategy).
