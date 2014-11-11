@@ -13,6 +13,6 @@ Optionen:
 - Option für Farbenblinde: Andere Darstellung der Farben von Spielelementen
 - Lehreroption: Anzeigen des richtigen Lambda-Terms unter einem Level oder beim Abspielen des Levels
 
-Logische Blöcke:
+Logische Modi:
 - Editor: Hier werden Spielelemente angezeigt, hinzugefügt, verschoben, gelöscht, umgefärbt
 - Konversionsmodus: Hier wird ein Ergebnis des Editors genommen und per Beta-Konversion in einen minimalen Term umgewandelt. Dabei kann man verschiedene Reduktions-Strategien anwenden (Wikipedia: Reduction Strategy/ Evaluation Strategy).
