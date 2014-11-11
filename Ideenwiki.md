@@ -24,4 +24,4 @@
 - Achievements
 - Avatar
 - Belohnung für Lösen eines Levels (z.B. Münzen, eintauschbar gegen Witze/Random Facts/Hints; nächster Level)
-- Sounds: Bei Drag&Drop von Spielelementen, nach erolgreichem Abschluss des Levels, im Konversionsmodus (beim Fressen, beim Ersetzen von Eiern etc.)
+- Sounds: Bei Drag&Drop von Spielelementen, nach erfolgreichem Abschluss des Levels, im Konversionsmodus (beim Fressen, beim Ersetzen von Eiern etc.)
