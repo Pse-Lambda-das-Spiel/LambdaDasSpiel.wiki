@@ -13,4 +13,4 @@ Welcome to the LambdaDasSpiel wiki!
 
 5. Mi. 10.Dez.2014, 16:00Uhr
 
-BT ≙ Betreuertreffen
+_BT ≙ Betreuertreffen_
