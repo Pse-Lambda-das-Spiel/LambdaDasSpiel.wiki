@@ -23,4 +23,5 @@ Gamification:
 - Accounts/ Profile
 - Achievements
 - Avatar
-- Belohnung für Lösen eines Levels (z.B. Münzen, eintauschbar gegen Witze?)
+- Belohnung für Lösen eines Levels (z.B. Münzen, eintauschbar gegen Witze/ Random Facts?)
+- Sounds: Bei Drag&Drop von Spielelementen, nach erolgreichem Abschluss des Levels, im Konversionsmodus (beim Fressen, beim Ersetzen von Eiern etc)
