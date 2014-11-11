@@ -14,3 +14,10 @@ Welcome to the LambdaDasSpiel wiki!
 5. Mi. 10.Dez.2014, 16:00Uhr
 
 _BT ≙ Betreuertreffen_
+
+
+**Links**
+
+Assets:
+
+http://letsmakegames.org/resources/art-assets-for-game-developers/
