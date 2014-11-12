@@ -27,5 +27,7 @@
 - Sounds: Bei Drag&Drop von Spielelementen, nach erfolgreichem Abschluss des Levels, im Konversionsmodus (beim Fressen, beim Ersetzen von Eiern etc.)
 
 Links für Beispiele zum Pflichtenheft:
+
 http://www.karllorey.de/informatik-studium/vorlesungen/softwarepraktikum/pflichtenheft-in-latex/
+
 http://www.youtube.com/watch?v=kyYubloRw3E&index=8&list=PL22ZNLSohCRGX1Efp5p17YVc3kOKT4o_3 ab 1:04:30 ca
