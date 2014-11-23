@@ -1,4 +1,4 @@
 * Robert: Use-case Diagramme
-* Farid : Nicht Funktionale Anforderungen 
+* Farid : Bilder einbinden 
 * Kay: GUI-Entwurf
 * Kai: ?
