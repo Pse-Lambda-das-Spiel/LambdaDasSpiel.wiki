@@ -38,7 +38,7 @@
 - B1: Weiter-Button
 
 **Namenswahlmenü**
-- N1: Kategorie-Label
+- N1: Namenseingabe-Textbox
 - B1: Weiter-Button
 - B2: Zurück-Button
 
