@@ -53,7 +53,7 @@
 - O2: Farbenblindenmodus-Checkbox
 - O3: Statistik-Button
 - O4: Geräusche-Slider
-- 05: Musik-Slides
+- O5: Musik-Slides
 - O6: Hilfe-Slider
 - B2: Zurück-Button
 
