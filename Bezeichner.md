@@ -3,12 +3,12 @@
 - K2: Achievement-Label
 - B1: Zurück-Button
 
-**Profil-Auswahl**
+**Profilauswahlmenü**
 - P1: Name-Button
 - P2: Konfigurations-Button
 - P3: Hinzufügen-Button
 
-**Editermodus**
+**Editer-Modus**
 - G1: Pause-Button
 - G2: Hinweis-Button
 - G3: Hilfe-Button
@@ -33,16 +33,16 @@
 
 **Sprachauswahlmenü**
 - S1: Sprache-Label
-- S2: Sprachauswahl-Label
+- S2: Sprachauswahl-Button
 - S3: Flagge-Image
 - B1: Weiter-Button
 
-**Namenswahl**
+**Namenswahlmenü**
 - N1: Kategorie-Label
 - B1: Weiter-Button
-- B2: Zurücl-Button
+- B2: Zurück-Button
 
-**Avatarauswahl**
+**Avatarauswahlmenü**
 - A1: Avatar-Image
 - A2: Avatarauswahl-Button
 - B1: Zurück-Button
@@ -64,17 +64,17 @@
 - E4: Münzen-Label
 - B2: Zurück-Button
 
-**Statistik**
+**Statistikmenü**
 - S1,2,..,n: Statistik-Label
 - B2: Zurück-Button
 
-**Reduktionsmodus**
+**Reduktions-Modus**
 - R1: Abspiel-Button
-- R2: Schritt-vorwärts-Button
-- R3: Schritt-rückwärts-Button
+- R2: Schritt-Vorwärts-Button
+- R3: Schritt-Rückwärts-Button
 - R4: Zurück-Button
 
-**Levelabschluss**
+**Levelabschlussdialog**
 - LC1: "Wiederholung"-Button
 - LC2: "Nächster-Level"-Button
 - LC3: "Hauptmenü"-Button
