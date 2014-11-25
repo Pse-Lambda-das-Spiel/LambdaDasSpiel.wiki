@@ -29,7 +29,7 @@
 - H4: Optionen-Button
 - H5: Stumm-Checkbox
 - H6: Einkaufs-Button
-- H7: Auslogg-Button
+- H7: Logout-Button
 
 **Sprachauswahlmenü**
 - S1: Sprache-Label
