@@ -63,3 +63,23 @@
 - E3: Texturen-Dropdownmenu?
 - E4: Münzen-Label
 - B2: Zurück-Button
+
+**Statistik**
+- S1,2,..,n: Statistik-Label
+- B2: Zurück-Button
+
+**Reduktionsmodus**
+- R1: Abspiel-Button
+- R2: Schritt-vorwärts-Button
+- R3: Schritt-rückwärts-Button
+- R4: Zurück-Button
+
+**Levelabschluss**
+- LC1: "Wiederholung"-Button
+- LC2: "Nächster-Level"-Button
+- LC3: "Hauptmenü"-Button
+
+**Pausemenü**
+- PM1: "Weiterspielen"-Button
+- PM2: "Zurücksetzen"-Button
+- PM3: "Hauptmenü"-Button
