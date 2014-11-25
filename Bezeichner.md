@@ -1,4 +1,4 @@
-**Erfolgs-/Achievementmenü**
+**Erfolgsmenü**
 - K1: Kategorie-Label
 - K2: Achievement-Label
 - B1: Zurück-Button
