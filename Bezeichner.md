@@ -48,7 +48,7 @@
 - B1: Zurück-Button
 - B3: Bestätigungs-Button
 
-**Optionmenü**
+**Optionsmenü**
 - O1: Lehrermodus-Checkbox
 - O2: Farbenblindenmodus-Checkbox
 - O3: Statistik-Button
