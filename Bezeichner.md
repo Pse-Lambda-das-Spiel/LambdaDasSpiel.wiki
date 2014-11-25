@@ -8,7 +8,7 @@
 - P2: Konfigurations-Button
 - P3: Hinzufügen-Button
 
-**Editer-Modus**
+**Editor-Modus**
 - G1: Pause-Button
 - G2: Hinweis-Button
 - G3: Hilfe-Button
