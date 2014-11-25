@@ -30,3 +30,36 @@
 - H5: Stumm-Checkbox
 - H6: Einkaufs-Button
 - H7: Auslogg-Button
+
+**Sprachauswahlmenü**
+- S1: Sprache-Label
+- S2: Sprachauswahl-Label
+- S3: Flagge-Image
+- B1: Weiter-Button
+
+**Namenswahl**
+- N1: Kategorie-Label
+- B1: Weiter-Button
+- B2: Zurücl-Button
+
+**Avatarauswahl**
+- A1: Avatar-Image
+- A2: Avatarauswahl-Button
+- B1: Zurück-Button
+- B3: Bestätigungs-Button
+
+**Optionmenü**
+- O1: Lehrermodus-Checkbox
+- O2: Farbenblindenmodus-Checkbox
+- O3: Statistik-Button
+- O4: Geräusche-Slider
+- 05: Musik-Slides
+- O6: Hilfe-Slider
+- B2: Zurück-Button
+
+**Einkaufsmenü**
+- E1: Musik-Dropdownmenu?
+- E2: Hintergrund-Dropdownmenu?
+- E3: Texturen-Dropdownmenu?
+- E4: Münzen-Label
+- B2: Zurück-Button
