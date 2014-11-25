@@ -58,9 +58,9 @@
 - B2: Zurück-Button
 
 **Einkaufsmenü**
-- E1: Musik-Dropdownmenu?
-- E2: Hintergrund-Dropdownmenu?
-- E3: Texturen-Dropdownmenu?
+- E1: Musik-Dropdownmenü
+- E2: Hintergrund-Dropdownmenü
+- E3: Texturen-Dropdownmenü
 - E4: Münzen-Label
 - B2: Zurück-Button
 
