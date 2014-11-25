@@ -14,7 +14,7 @@
 - G3: Hilfe-Button
 - G4: Drag&Drop-Elemente
 - G5: Reduktions-Button
-- G6: Levelzikl-Button
+- G6: Levelziel-Button
 
 **Levelauswahlmenü**
 - L1,2,3: Levelstart-Button
