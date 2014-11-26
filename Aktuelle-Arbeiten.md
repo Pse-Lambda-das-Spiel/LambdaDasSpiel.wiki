@@ -1,4 +1,4 @@
 * Robert: Use-case Diagramme
 * Farid : Bilder einbinden 
-* Kay: GUI-Entwurf
+* Kay: Beschreibung überarbeiten und Korrektur
 * Kai: ?
