@@ -18,8 +18,7 @@
 - G7: Term-View
 - G8: Reset-Button
 - G9: Reduktionsstrategie-Button (fehlt noch im Bild)
-
--TM1: Lambdaterm-Label
+- TM1: Lambdaterm-Label
 
 **Levelauswahlmenü**
 - L1,2,3: Levelstart-Button
