@@ -16,8 +16,7 @@
 - G5: Reduktions-Button
 - G6: Levelziel-Button
 - G7: Term-View
-- G8: Reset-Button
-- G9: Reduktionsstrategie-Button (fehlt noch im Bild)
+- G8: Reduktionsstrategie-Button (fehlt noch im Bild)
 - TM1: Lambdaterm-Label
 
 **Levelauswahlmenü**
@@ -72,7 +71,7 @@
 - S1,2,..,n: Statistik-Label
 - B2: Zurück-Button
 
-**Reduktions-Modus** (mit aktiviertem Lehrer-Modus?, anstatt R steht im Bild noch PS)
+**Reduktions-Modus** (mit aktiviertem Lehrer-Modus?)
 - R2: Abspiel-Button
 - R1: Schritt-Vorwärts-Button
 - R3: Schritt-Rückwärts-Button
@@ -85,5 +84,5 @@
 
 **Pausemenü**
 - PM1: Weiterspielen-Button
-- PM2: Zurücksetzen-Button (ist schon im Editor-Modus in G8?)
+- PM2: Zurücksetzen-Button
 - PM3: Hauptmenü-Button
