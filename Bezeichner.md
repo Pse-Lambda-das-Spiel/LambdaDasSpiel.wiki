@@ -72,13 +72,11 @@
 - S1,2,..,n: Statistik-Label
 - B2: Zurück-Button
 
-**Reduktions-Modus**
+**Reduktions-Modus** (mit aktiviertem Lehrer-Modus?, anstatt R steht im Bild noch PS)
 - R2: Abspiel-Button
 - R1: Schritt-Vorwärts-Button
 - R3: Schritt-Rückwärts-Button
 - R4: Zurück-Button
-mit aktiviertem Lehrer-Modus?
-anstatt R steht im Bild noch PS
 
 **Levelabschlussdialog**
 - LC1: Wiederholen-Button
