@@ -16,7 +16,7 @@
 - G5: Reduktions-Button
 - G6: Levelziel-Button
 - G7: Term-View
-- G8: Reduktionsstrategie-Button (fehlt noch im Bild)
+- G8: Reduktionsstrategie-Button
 - TM1: Lambdaterm-Label
 
 **Levelauswahlmenü**
