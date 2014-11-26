@@ -49,7 +49,7 @@
 - A1: Avatar-Image
 - A2: Avatarauswahl-Buttons
 - B1: Zurück-Button
-- B3: Bestätigungs-Button (fehlt noch im Bild)
+- B3: Bestätigungs-Button
 
 **Optionsmenü**
 - O1: Lehrermodus-Checkbox
