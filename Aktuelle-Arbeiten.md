@@ -1,10 +1,11 @@
 * Robert: Use-case Diagramme
 * Farid : Bilder einbinden 
-* Kay: Beschreibung überarbeiten und Korrektur
+* Kay:
 * Kai: ?
 
-**Präsentationshintergrund für Farid**
+**Fragen**
+* Abbildung 13: B3 steht in der Beschreibung, aber nicht auf dem Bild. Ist das ein Fehler oder muss man den Button noch ins Bild irgendwo einfügen?
+* **Antwort**
 
-[Icon](http://abload.de/img/presentation_backgrouc0kax.png)
-
-![icon](http://abload.de/img/presentation_backgrouc0kax.png)
+* Buttons, die schon einen expliziten Bezeichnet haben (z.B. im Hauptmenü der "Erfolge"-Button: Sollen dies Bezeichnungen in Anführungszeichen gesetzt werden oder nicht? Derzeit stehen sie ohne Anführungszeichen im Pflichtenheft.
+* **Antwort**
