@@ -6,3 +6,4 @@
 * Nach Nachnamen sortieren
 * KIT-Logos einfügen
 * ss zu ß
+* Link zu Images
