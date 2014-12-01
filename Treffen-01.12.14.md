@@ -6,4 +6,4 @@
 * Nach Nachnamen sortieren
 * KIT-Logos einfügen
 * ss zu ß
-* Link zu Images
+* Link zu Images (http://www.clipartpanda.com/categories/baby-lamb-clip-art)
