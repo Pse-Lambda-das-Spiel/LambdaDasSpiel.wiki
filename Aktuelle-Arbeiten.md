@@ -1,2 +1,2 @@
-* Farid : Bilder einbinden 
+* Farid :
 * Kay:
