@@ -1,4 +1,4 @@
-* Robert: Hardware Bedingungen bei Produktumgebung hinzufügen
+* Robert:
 * Farid:
 * Kay:
 
