@@ -1,0 +1,6 @@
+* Application zu Applikation
+* Sandbox ins Glossar
+* B1 = Weiter, B2 = Zurück (im GUI, Text und Diagramme)
+* Paradigma im Glossar
+* Shop in Präsentation
+*
