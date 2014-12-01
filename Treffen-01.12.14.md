@@ -5,3 +5,4 @@
 * Shop in Präsentation
 * Nach Nachnamen sortieren
 * KIT-Logos einfügen
+* ss zu ß
