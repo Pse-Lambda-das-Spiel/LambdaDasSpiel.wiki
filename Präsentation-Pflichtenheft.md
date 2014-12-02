@@ -36,7 +36,8 @@ Eingabe-Bestimmung: Eingabe zu geg. Ausgabe finden
 Ausgabe-Bestimmung: Ausgabe zu geg. Eingabe finden  
 
 **Folie 9**  
-Münzen, die man nach erfolgreichem Lösen des Levels erhält und im Shop gegen Belohnungen eintauschen kann *mehr dazu folgt gleich*
+Münzen, die man nach erfolgreichem Lösen des Levels erhält und im Shop gegen Belohnungen eintauschen kann (*mehr dazu folgt*)
+
 Beispielerfolge  
 Sandbox: *nicht Modus sagen*, freies Level im Baukastenprinzip mit nachfolgender Reduktion 
 
