@@ -1,5 +1,5 @@
 **Folie 1**  
-Allgemein "Lamb.da" erklären ohne Bezug auf noch nicht erklärte Themen zu nehmen (Lamb in Lambda, Da = Danburit)
+Allgemein "Lamb.da" erklären ohne Bezug auf noch nicht erklärte Themen zu nehmen (Lamb in Lambda = Lamm, Da = Edelsteintyp Danburit)
 
 **Folie 2**  
 1. Nur untypisiertes Lambda-Kalkül, inklusive Reduktionsstrategien  
@@ -36,8 +36,9 @@ Eingabe-Bestimmung: Eingabe zu geg. Ausgabe finden
 Ausgabe-Bestimmung: Ausgabe zu geg. Eingabe finden  
 
 **Folie 9**  
+Münzen, die man nach erfolgreichem Lösen des Levels erhält und im Shop gegen Belohnungen eintauschen kann *mehr dazu folgt gleich*
 Beispielerfolge  
-Sandbox: *nicht Modus sagen*, freies Level o.ä.  
+Sandbox: *nicht Modus sagen*, freies Level im Baukastenprinzip mit nachfolgender Reduktion 
 
 **Folie 10**  
 Allgemeine Beschreibung  
