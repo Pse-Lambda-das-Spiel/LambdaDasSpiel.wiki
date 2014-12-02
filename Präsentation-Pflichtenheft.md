@@ -18,13 +18,13 @@ Erklären in Reihenfolge:
 4. grüner Edelstein  
 
 **Folie 5**  
-* Verzauberungsregel:  
+**Verzauberungsregel:**  
 1. Lamm verzaubert horizontal vor sich stehenden Freundeskreis und ersetzt *eigene* (nicht aufbewahrte) Edelsteine durch verzauberten Freundeskreis  
 2. verzauberter Freundeskreis verschwindet  
 3. zauberndes Lamm verliert Farbe und Zauberstab  
-* Umfärbungsregel: angewandt vor Verzauberungsregel, falls in beiden Freundeskreisen die gleiche Farbe vorkommt, ersetze dann Farbe in verzaubertem Freundeskreis  
-* 1. Regel fLoZ: weißes Lamm mit nur einem Freund bzw Edelstein verschwindet  
-* 2. Regel fLoZ: wenn weißes Lamm der horizontal erste Freund (vor allen Edelsteinen, kannst du auch weglassen) eines anderen Lamms ist, verschwindet dieses  
+**Umfärbungsregel:** angewandt vor Verzauberungsregel, falls in beiden Freundeskreisen die gleiche Farbe vorkommt, ersetze dann Farbe in verzaubertem Freundeskreis  
+**1. Regel fLoZ:** weißes Lamm mit nur einem Freund bzw Edelstein verschwindet  
+**2. Regel fLoZ:** wenn weißes Lamm der horizontal erste Freund (vor allen Edelsteinen, kannst du auch weglassen) eines anderen Lamms ist, verschwindet dieses  
 
 **Folie 6/ 7**  
 1. Kurze allgemeine Beschreibung  
