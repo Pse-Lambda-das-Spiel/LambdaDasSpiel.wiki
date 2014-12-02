@@ -11,6 +11,7 @@ Für Variable und Abstraktion: Farbe repräsentiert Variablennamen (z.B. x = bla
 
 **Folie 4**  
 Wie ein Baum strukturiert  
+Erklären in Reihenfolge:  
 1. blaues Lamm  
 2. rotes Lamm mit rotem Edelstein  
 3. weißes Lamm mit blauen Edelsteinen  
