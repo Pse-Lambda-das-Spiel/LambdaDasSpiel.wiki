@@ -2,9 +2,9 @@
 Allgemein "Lamb.da" erklären ohne Bezug auf noch nicht erklärte Themen zu nehmen (Lamb in Lambda, Da = Danburit)
 
 **Folie 2**  
-Nur untypisiertes Lambda-Kalkül, inklusive Reduktionsstrategien  
-Gamification: Anwendung von Spielelementen in spielfremdem Kontext  
-Kindgerechte Bedienung: Symbole und Bilder anstatt Text so oft wie möglich  
+1. Nur untypisiertes Lambda-Kalkül, inklusive Reduktionsstrategien  
+2. Gamification: Anwendung von Spielelementen in spielfremdem Kontext  
+3. Kindgerechte Bedienung: Symbole und Bilder anstatt Text so oft wie möglich  
 
 **Folie 3**  
 Für Variable und Abstraktion: Farbe repräsentiert Variablennamen (z.B. x = blau, y = grün etc)
@@ -18,10 +18,13 @@ Erklären in Reihenfolge:
 4. grüner Edelstein  
 
 **Folie 5**  
-Verzauberungsregel: Lamm verzaubert horizontal vor sich stehenden Freundeskreis und ersetzt *eigene* (nicht aufbewahrte) Edelsteine durch verzauberten Freundeskreis, verzauberter Freundeskreis verschwindet, zauberndes Lamm verliert Farbe und Zauberstab  
-Umfärbungsregel: passiert bei Verzauberungsregel, wird angewandt falls in beiden Freundeskreisen die gleiche Farbe vorkommt, ersetze dann Farbe in verzaubertem Freundeskreis  
+Verzauberungsregel:  
+1.Lamm verzaubert horizontal vor sich stehenden Freundeskreis und ersetzt *eigene* (nicht aufbewahrte) Edelsteine durch verzauberten Freundeskreis  
+2.verzauberter Freundeskreis verschwindet  
+3. zauberndes Lamm verliert Farbe und Zauberstab  
+Umfärbungsregel: angewandt vor Verzauberungsregel, falls in beiden Freundeskreisen die gleiche Farbe vorkommt, ersetze dann Farbe in verzaubertem Freundeskreis  
 1. Regel fLoZ: weißes Lamm mit nur einem Freund bzw Edelstein verschwindet  
-2. Regel fLoZ: wenn weißes Lamm der horizontal erste Freund (vor allen Edelsteinen) eines anderen Lamms ist, verschwindet dieses  
+2. Regel fLoZ: wenn weißes Lamm der horizontal erste Freund (vor allen Edelsteinen, kannst du auch weglassen) eines anderen Lamms ist, verschwindet dieses  
 
 **Folie 6/ 7**  
 1. Kurze allgemeine Beschreibung  
