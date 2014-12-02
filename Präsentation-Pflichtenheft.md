@@ -1,23 +1,52 @@
 **Folie 1**
+Allgemein "Lamb.da" erklären ohne Bezug auf noch nicht erklärte Themen zu nehmen (Lamb in Lambda, Da = Danburit)
 
 **Folie 2**
+Nur untypisiertes Lambda-Kalkül, inklusive Reduktionsstrategien
+Gamification: Anwendung von Spielelementen in spielfremdem Kontext
+Kindgerechte Bedienung: Symbole und Bilder anstatt Text so oft wie möglich
 
 **Folie 3**
+Für Variable und Abstraktion: Farbe repräsentiert Variablennamen (z.B. x = blau, y = grün etc)
 
 **Folie 4**
+Wie ein Baum strukturiert
+1. blaues Lamm
+2. rotes Lamm mit rotem Edelstein
+3. weißes Lamm mit blauen Edelsteinen
+4. grüner Edelstein
 
 **Folie 5**
+Verzauberungsregel: Lamm verzaubert horizontal vor sich stehenden Freundeskreis und ersetzt *eigene* (nicht aufbewahrte) Edelsteine durch verzauberten Freundeskreis, verzauberter Freundeskreis verschwindet, zauberndes Lamm verliert Farbe und Zauberstab
+Umfärbungsregel: passiert bei Verzauberungsregel, wird angewandt falls in beiden Freundeskreisen die gleiche Farbe vorkommt, ersetze dann Farbe in verzaubertem Freundeskreis
+1. Regel fLoZ: weißes Lamm mit nur einem Freund bzw Edelstein verschwindet
+2. Regel fLoZ: wenn weißes Lamm der horizontal erste Freund (vor allen Edelsteinen) eines anderen Lamms ist, verschwindet dieses
 
-**Folie 6**
-
-**Folie 7**
+**Folie 6/ 7**
+1. Kurze allgemeine Beschreibung
+2. Ein Satz pro UI-Element (Laserpointer?)
 
 **Folie 8**
+Reduktion hat Eingabe und minimale Ausgabe
+Eingabe-Bestimmung: Eingabe zu geg. Ausgabe finden
+Ausgabe-Bestimmung: Ausgabe zu geg. Eingabe finden
 
 **Folie 9**
+Beispielerfolge
+Sandbox: *nicht Modus sagen*, freies Level o.ä.
 
 **Folie 10**
+Allgemeine Beschreibung
+Kategorie + kaufbare Elemente
 
 **Folie 11**
+Lehrermodus: wird in Echtzeit angepasst
+Statistik: z.B. Erfolgsquote, Spielzeit
 
 **Folie 12**
+*Ihre*
+
+**Allgemein**
+so wenig ähms wie möglich
+nur bei GUIs zur Tafel drehen
+bei uns heißt Gruppe von Lämmern und Edelsteien Freundeskreis
