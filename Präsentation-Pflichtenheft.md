@@ -1,5 +1,5 @@
 **Folie 1**  
-Allgemein "Lamb.da" erklären ohne Bezug auf noch nicht erklärte Themen zu nehmen (Lamb in Lambda = Lamm, Da = Edelsteintyp Danburit)
+Allgemein "Lamb.da" erklären ohne Bezug auf noch nicht erklärte Themen zu nehmen (Lamb in Lambda = Lamm, Da = Edelsteintyp Danburit, Lambda = Name des Kalküls)
 
 **Folie 2**  
 1. Nur untypisiertes Lambda-Kalkül, inklusive Reduktionsstrategien  
@@ -27,8 +27,11 @@ Erklären in Reihenfolge:
 **2. Regel fLoZ:** wenn weißes Lamm der horizontal erste Freund (vor allen Edelsteinen, kannst du auch weglassen) eines anderen Lamms ist, verschwindet dieses  
 
 **Folie 6/ 7**  
-1. Kurze allgemeine Beschreibung  
-2. Ein Satz pro UI-Element (Laserpointer?)  
+1.Kurze allgemeine Beschreibung:  
+* **Editormodus:** Hier kann der Spieler die Spielelemente in eine bestimmte Anordnung bringen, um das Levelziel zu erreichen. Die Spielelemente lassen sich auch färben (außer Lämmer ohne Zauberstäbe). Dabei können bestimmte Einschränkungen im Level vorgegeben sein (bereits auf dem Spielfeld platzierte Spielelemente, beschränkte Anzahl an Spielelementen).  
+* **Reduktionsmodus:** Hier wird die im Editormodus erstellte Anordnung gemäß den Spielregeln umgewandelt. Der Spieler kann die Reduktionsschritte einzeln oder automatisch per Abspielmodus ausführen lassen. Dann erscheint Levelabschluss-Dialog (Erfolg ?, Belohnung)
+
+2.Ein Satz pro UI-Element (Laserpointer?)  
 
 **Folie 8**  
 Reduktion hat Eingabe und minimale Ausgabe  
@@ -39,7 +42,7 @@ Ausgabe-Bestimmung: Ausgabe zu geg. Eingabe finden
 Münzen, die man nach erfolgreichem Lösen des Levels erhält und im Shop gegen Belohnungen eintauschen kann (*mehr dazu folgt*)
 
 Beispielerfolge  
-Sandbox: *nicht Modus sagen*, freies Level im Baukastenprinzip mit nachfolgender Reduktion 
+Sandbox: *nicht Modus sagen*, freies Level (ohne Levelziel und andere Einschränkungen) im Baukastenprinzip mit nachfolgender Reduktion 
 
 **Folie 10**  
 Allgemeine Beschreibung  
@@ -55,6 +58,6 @@ Statistik: z.B. Erfolgsquote, Spielzeit
 **Allgemein**  
 so wenig ähms wie möglich  
 nur bei GUIs zur Tafel drehen  
-bei uns heißt Gruppe von Lämmern und Edelsteien Freundeskreis (nicht Familie)  
+bei uns heißt Gruppe von Lämmern und Edelsteinen (vertikal betrachtet) Freundeskreis (nicht Familie)  
 aufbewahrter Edelstein: Steht direkt (in der ersten Reihe) unter einem Lamm, beliebige Farbe  
 besessener Edelstein: Steht irgendwo (in einer beliebigen Reihe) unter einem Lamm, gleiche Farbe wie dieses Lamm  
