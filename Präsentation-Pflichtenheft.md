@@ -54,5 +54,5 @@ Statistik: z.B. Erfolgsquote, Spielzeit
 so wenig ähms wie möglich  
 nur bei GUIs zur Tafel drehen  
 bei uns heißt Gruppe von Lämmern und Edelsteien Freundeskreis (nicht Familie)  
-aufbewahrter Edelstein: Steht direkt (in der ersten Reihe) unter einem Lamm, beliebige Farbe
-besessener Edelstein: Steht irgendwo (in einer beliebigen Reihe) unter einem Lamm, gleiche Farbe wie dieses Lamm
+aufbewahrter Edelstein: Steht direkt (in der ersten Reihe) unter einem Lamm, beliebige Farbe  
+besessener Edelstein: Steht irgendwo (in einer beliebigen Reihe) unter einem Lamm, gleiche Farbe wie dieses Lamm  
