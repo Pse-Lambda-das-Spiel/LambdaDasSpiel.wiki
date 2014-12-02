@@ -50,4 +50,4 @@ Statistik: z.B. Erfolgsquote, Spielzeit
 **Allgemein**  
 so wenig ähms wie möglich  
 nur bei GUIs zur Tafel drehen  
-bei uns heißt Gruppe von Lämmern und Edelsteien Freundeskreis  
+bei uns heißt Gruppe von Lämmern und Edelsteien Freundeskreis (nicht Familie)  
