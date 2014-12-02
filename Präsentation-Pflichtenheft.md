@@ -23,7 +23,7 @@ Erklären in Reihenfolge:
 2. verzauberter Freundeskreis verschwindet  
 3. zauberndes Lamm verliert Farbe und Zauberstab  
 **Umfärbungsregel:** angewandt vor Verzauberungsregel, falls in beiden Freundeskreisen die gleiche Farbe vorkommt, ersetze dann Farbe in verzaubertem Freundeskreis  
-**1. Regel fLoZ:** weißes Lamm mit nur einem Freund bzw Edelstein verschwindet  
+**1. Regel fLoZ:** weißes Lamm mit nur einem Freund bzw (aufbewahrten) Edelstein verschwindet  
 **2. Regel fLoZ:** wenn weißes Lamm der horizontal erste Freund (vor allen Edelsteinen, kannst du auch weglassen) eines anderen Lamms ist, verschwindet dieses  
 
 **Folie 6/ 7**  
@@ -54,3 +54,5 @@ Statistik: z.B. Erfolgsquote, Spielzeit
 so wenig ähms wie möglich  
 nur bei GUIs zur Tafel drehen  
 bei uns heißt Gruppe von Lämmern und Edelsteien Freundeskreis (nicht Familie)  
+aufbewahrter Edelstein: Steht direkt (in der ersten Reihe) unter einem Lamm, beliebige Farbe
+besessener Edelstein: Steht irgendwo (in einer beliebigen Reihe) unter einem Lamm, gleiche Farbe wie dieses Lamm
