@@ -1,6 +1,6 @@
-* Robert:
+* Robert: Menüs
 * Farid:
-* Kay:
+* Kay: Shop
 
 _______________________
 
