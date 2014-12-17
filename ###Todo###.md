@@ -1,7 +1,7 @@
 * Android-Lifecycle: Pause, resume etc (Robert)
 * Popups mit libgdx: Pausemenü etc (Robert)
 * Android Berechtigungen
-* Animationen
+* Animationen(Farid)
 * Lambdakram (Flo)
 * json: Level, Profile, Sounds, Hintergrundbilder, Ordnerstruktur (Kay, Robert)
 * Hauptmenü (Kai)
@@ -10,7 +10,7 @@
 * Optionsmenü
 * Levelmenü
 * Achievementmenü
-* Statistikmenü
+* Statistikmenü(Farid)
 * Introduction
 
 Generell: UML-Diagramme + Dokumentation + Entwurfsentscheidungen + Sequenzdiagramme falls nötig
