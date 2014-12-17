@@ -11,9 +11,9 @@
 * Levelmenü
 * Achievementmenü
 * Statistikmenü
+* Introduction
 
-
-Generell: UML-Diagramme + Dokumentation + Entwurfsentscheidungen
+Generell: UML-Diagramme + Dokumentation + Entwurfsentscheidungen + Sequenzdiagramme falls nötig
 
 _______________________
 
