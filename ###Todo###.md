@@ -1,6 +1,9 @@
+* Android-Lifecycle: Pause, resume etc (Robert)
+* Popups mit libgdx: Pausemenü etc
+* Android Berechtigungen
 * Animationen
-* Lambdakram
-* json: Level, Profile, Sounds, Hintergrundbilder, Ordnerstruktur
+* Lambdakram (Flo)
+* json: Level, Profile, Sounds, Hintergrundbilder, Ordnerstruktur (Kay, Robert)
 * Hauptmenü
 * Profilauswahlmenü: Auswählen, erstellen, löschen, bearbeiten
 * Shop
@@ -10,7 +13,7 @@
 * Statistikmenü
 
 
-
+Generell: UML-Diagramme + Dokumentation
 
 _______________________
 
