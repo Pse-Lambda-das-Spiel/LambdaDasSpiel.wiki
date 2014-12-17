@@ -21,3 +21,7 @@ _______________________
 - Wurzel des Lambda-Terms immer LambdaAbstraction?
 - Visibility von Methoden im Interface (Observer, Visitor)?
 - List of all used colors in a term + generateNewColor(in alpha conversion)
+
+
+---
+Frage: Gehört zu "json: Level, Profile..." auch Profile-, LevelModel und so? Oder gehts nur darum wie man die Dinge abspeichert?
