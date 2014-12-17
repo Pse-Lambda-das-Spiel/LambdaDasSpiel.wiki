@@ -1,5 +1,5 @@
 * Android-Lifecycle: Pause, resume etc (Robert)
-* Popups mit libgdx: Pausemenü etc
+* Popups mit libgdx: Pausemenü etc (Robert)
 * Android Berechtigungen
 * Animationen
 * Lambdakram (Flo)
