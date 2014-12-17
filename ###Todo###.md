@@ -4,8 +4,8 @@
 * Animationen
 * Lambdakram (Flo)
 * json: Level, Profile, Sounds, Hintergrundbilder, Ordnerstruktur (Kay, Robert)
-* Hauptmenü
-* Profilauswahlmenü: Auswählen, erstellen, löschen, bearbeiten
+* Hauptmenü (Kai)
+* Profilauswahlmenü: Auswählen, erstellen, löschen, bearbeiten (Kai)
 * Shop
 * Optionsmenü
 * Levelmenü
