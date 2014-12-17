@@ -13,7 +13,7 @@
 * Statistikmenü
 
 
-Generell: UML-Diagramme + Dokumentation
+Generell: UML-Diagramme + Dokumentation + Entwurfsentscheidungen
 
 _______________________
 
