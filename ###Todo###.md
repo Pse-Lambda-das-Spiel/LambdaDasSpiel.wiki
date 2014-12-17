@@ -1,6 +1,16 @@
-* Robert: Menüs
-* Farid:
-* Kay: Shop
+* Animationen
+* Lambdakram
+* json: Level, Profile, Sounds, Hintergrundbilder, Ordnerstruktur
+* Hauptmenü
+* Profilauswahlmenü: Auswählen, erstellen, löschen, bearbeiten
+* Shop
+* Optionsmenü
+* Levelmenü
+* Achievementmenü
+* Statistikmenü
+
+
+
 
 _______________________
 
