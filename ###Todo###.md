@@ -16,6 +16,7 @@ https://github.com/libgdx/libgdx/wiki/Reading-&-writing-JSON
 
 Generell: UML-Diagramme + Dokumentation + Entwurfsentscheidungen + Sequenzdiagramme falls nötig
 
+UPDATE: Wenn etwas fertiggestellt ist oder derjenige denkt, es sei fertiggestellt, dann bitte ein "**done**" hintendrin
 _______________________
 
 - Undo-Button im Editor-Modus (latex)
