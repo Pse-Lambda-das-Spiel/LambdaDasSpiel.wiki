@@ -4,6 +4,7 @@
 * Animationen(Farid)
 * Lambdakram (Flo)
 * json: Level, Profile, Sounds, Hintergrundbilder, Ordnerstruktur (Kay, Robert)
+https://github.com/libgdx/libgdx/wiki/Reading-&-writing-JSON
 * Hauptmenü (Kai)
 * Profilauswahlmenü: Auswählen, erstellen, löschen, bearbeiten (Kai)
 * Shop
