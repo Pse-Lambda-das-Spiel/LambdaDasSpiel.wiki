@@ -7,6 +7,7 @@
 https://github.com/libgdx/libgdx/wiki/Reading-&-writing-JSON
 * Hauptmenü (Kai)
 * Profilauswahlmenü: Auswählen, erstellen, löschen, bearbeiten (Kai)
+(Sprachen: https://github.com/libgdx/libgdx/wiki/Internationalization-and-Localization)
 * Shop
 * Optionsmenü (Kai)
 * Levelmenü (Kay)
@@ -23,4 +24,3 @@ _______________________
 - Wurzel des Lambda-Terms immer LambdaAbstraction?
 - Visibility von Methoden im Interface (Observer, Visitor)?
 - List of all used colors in a term + generateNewColor(in alpha conversion)
-
