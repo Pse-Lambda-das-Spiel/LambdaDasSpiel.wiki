@@ -8,7 +8,7 @@ https://github.com/libgdx/libgdx/wiki/Reading-&-writing-JSON
 * Hauptmenü (Kai)
 * Profilauswahlmenü: Auswählen, erstellen, löschen, bearbeiten (Kai)
 * Shop
-* Optionsmenü
+* Optionsmenü (Kai)
 * Levelmenü (Kay)
 * Achievementmenü
 * Statistikmenü(Farid)
@@ -24,6 +24,3 @@ _______________________
 - Visibility von Methoden im Interface (Observer, Visitor)?
 - List of all used colors in a term + generateNewColor(in alpha conversion)
 
-
----
-Frage: Gehört zu "json: Level, Profile..." auch Profile-, LevelModel und so? Oder gehts nur darum wie man die Dinge abspeichert?
