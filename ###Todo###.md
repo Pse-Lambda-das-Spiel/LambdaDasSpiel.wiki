@@ -8,7 +8,7 @@ https://github.com/libgdx/libgdx/wiki/Reading-&-writing-JSON
 * Hauptmenü (Kai)
 * Profilauswahlmenü: Auswählen, erstellen, löschen, bearbeiten (Kai)
 (Sprachen: https://github.com/libgdx/libgdx/wiki/Internationalization-and-Localization)
-* Shop
+* Shop (Kay)
 * Optionsmenü (Kai) (hab Aktionen auf z.B. Button als private Methode in die Klasse geschrieben.
 Keine Ahnung, ob es stimmt. Wüsste nicht wo ich es sonst hintun soll.)
 * Levelmenü (Kay)
