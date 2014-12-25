@@ -2,6 +2,7 @@
 * Popups mit libgdx: Pausemenü etc (Robert)
 * Android Berechtigungen
 * Animationen(Farid)
+https://github.com/libgdx/libgdx/wiki/2D-Animation
 * Lambdakram (Flo)
 * json: Level, Profile, Sounds, Hintergrundbilder, Ordnerstruktur (Kay, Robert)
 https://github.com/libgdx/libgdx/wiki/Reading-&-writing-JSON
