@@ -95,7 +95,7 @@ StatistikModel:
 - es müssen auch alle Statistiken hier stehen, die wir haben wollen. Also z.B. verzauberte Lämmer usw. In der Implementierungsphase geht das nicht mehr
 - successRate kannst du nicht einfach so abspeichern, sondern #versuche insgesamt und #versuche bestanden. getSuccessRate gibt dann den quotienten wieder.
 - Liste von bestandenen Leveln ist überflüssig, da reicht ein einzelner Integer
-- Observable/ Observer Kram fehlt, StatistikViewModel muss dass ja iwie anzeigen
+- Observable/ Observer Kram fehlt, StatistikViewController muss dass ja iwie anzeigen
 - update/ toMainmenu s.o.
 
 Generell:
