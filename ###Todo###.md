@@ -27,6 +27,7 @@ _______________________
 - Visibility von Methoden im Interface (Observer, Visitor)?
 - List of all used colors in a term + generateNewColor(in alpha conversion)
 _______________________
+
 UPDATE:
 LevelModel:
 - Level.levels static, besser List als ArrayList, Elemente können nicht über [] operator erreicht werden
