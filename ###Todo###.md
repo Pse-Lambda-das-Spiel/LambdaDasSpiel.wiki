@@ -23,9 +23,7 @@ UPDATE: Wenn etwas fertiggestellt ist oder derjenige denkt, es sei fertiggestell
 _______________________
 
 - Undo-Button im Editor-Modus (latex)
-- Wurzel des Lambda-Terms immer LambdaAbstraction?
-- Visibility von Methoden im Interface (Observer, Visitor)?
-- List of all used colors in a term + generateNewColor(in alpha conversion)
+- generateNewColor(in alpha conversion)
 - Änderung Drag&Drop Funktionalität
 
 _______________________
