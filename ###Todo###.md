@@ -24,9 +24,12 @@ _______________________
 - Undo-Button im Editor-Modus (latex)
 - generateNewColor(in alpha conversion)
 - Änderung Drag&Drop Funktionalität
+
 _______________________
 Frage: Wenn jetzt z.B. Profil oder Sprache geändert wird muss das (praktisch überall) geupdatet werden. Dann muss ich in den Klassen alle GUI-Elemente, die so verändert werden, als globale Variable hinschreiben (um sie in der update Methode noch ansprechbar zu machen)? Seh ich das so richtig?
 
+Und noch was: Methoden von Interfaces müssen ja nochmal in die implementierenden Klassen geschrieben werden(muss ich noch machen). Kann man davon ausgehen, dass alle eine leere default Implementierung haben, sodass man z.B. update-Methoden, die man nicht benötigt, nicht hinschreiben muss? Oder wie soll
+ich das machen?
 _______________________
 
 UPDATE  
