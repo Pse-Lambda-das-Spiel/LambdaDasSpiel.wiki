@@ -10,8 +10,7 @@ https://github.com/libgdx/libgdx/wiki/Reading-&-writing-JSON
 * Profilauswahlmenü: Auswählen, erstellen, löschen, bearbeiten (Kai)
 (Sprachen: https://github.com/libgdx/libgdx/wiki/Internationalization-and-Localization)
 * Shop (Kay)
-* Optionsmenü (Kai) (hab Aktionen auf z.B. Button als private Methode in die Klasse geschrieben.
-Keine Ahnung, ob es stimmt. Wüsste nicht wo ich es sonst hintun soll.)
+* Optionsmenü (Kai)
 * Levelmenü (Kay)
 * Achievementmenü
 * Statistikmenü(Farid)
@@ -25,6 +24,8 @@ _______________________
 - Undo-Button im Editor-Modus (latex)
 - generateNewColor(in alpha conversion)
 - Änderung Drag&Drop Funktionalität
+_______________________
+Frage: Wenn jetzt z.B. Profil oder Sprache geändert wird muss das (praktisch überall) geupdatet werden. Dann muss ich in den Klassen alle GUI-Elemente, die so verändert werden, als globale Variable hinschreiben (um sie in der update Methode noch ansprechbar zu machen)? Seh ich das so richtig?
 
 _______________________
 
@@ -44,34 +45,22 @@ LevelViewController:
 - startLevel Methode braucht als Parameter LevelModel und hat keinen Rückgabewert. ViewController-Wechsel s.o.
 - sollte Unterklasse von Controller sein
 
-Profile:
-- nenn es vll ProfileModel
+ProfileModel:
 - purchased: int[] noch mit Shop-Kram abstimmen, lieber über enum oä damit klar ist was gemeint ist
-- musicOn im settingsmodel
-- wozu notify methode? ist bereits im Observable vorgegeben und wird nur bei set-Methoden aufgerufen
+- musicOn im settingsmodel(wird aber nur vom Hauptmenü geändert. Ist so einfacher, kann man auch ändern)
 - ProfileModelObserver dazu? und entsprechend ein ProfileView, welches genau ein Profil anzeigt
+(für was den ProfileView?, habs jetzt ohne gemacht)
 
 ProfileManager:
-- notify s.o.
-- Observable: Welcher generics typ?
 - Profil-Editierung muss nicht das gesamte Profil ersetzen, sondern braucht nur die konkreten Variablen im ProfilModel ändern welche dann übers Observable Muster an die View weitergegeben werden
+(Wird nur beim Namen gemacht. Sorgt dafür das jedes Profil einen eindeutigen Namen hat)
 
 ProfileSelection:
-- Observer ist kein eigener Typ, du brauchst wenn dann einen ProfileManagerObserver
-- ne leere update() Methode brauchst du nicht, die dient ja nur dazu Argumente zu übergeben, weil das nicht über setScreen passieren kann
 - muss die Profilidentifizierung über den Namen als string gehen? das geht besser über eine Referenz zu einer ProfileModel Klasse, da gibts pro Profil ja auch nur genau eine Klasse
+(Kann ich ändern. Seh aber eigentlich keinen Grund dafür, außer vllt. dass es "schöner" aussieht)
 
 ProfilEdit:
-- muss speichern, in welchem der 3 Zustände er sich befindet. Am besten mit 3 verschiedenen Views als Unterklasse einer "ProfileEditViewController" Klasse oder so ähnlich
-- changeLanguage passiert doch in back()/ forth() je nachdem an welchem Punkt er ist. Geht auch besser über eine ProfileEditViewController Klasse, damit du switch-case vermeidest
-- was fürn Observer ist gemeint? Da fehlt evtl eine entsprechende Observer Klasse
-
-SettingsModel:
-- notify s.o.
-- zum Observable fehlt ein Observer
-
-SettingsViewController:
-- notify, observer, update s.o.
+(habs jetzt in 3 Teile gesplittet)
 
 Item:
 - gib dem mal einen genaueren Namen, z.B. ShopItem oder so, Sound sind eher Music, Image auch BackgroundImage
