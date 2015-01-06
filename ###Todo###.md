@@ -85,9 +85,11 @@ ShopViewController:
 
 StatistikModel:
 - english(done)
-- resetStatistic wird wo benötigt?(da war gedacht dass wir im Statistikmenü ein Button reset hinzufügen)
+- resetStatistic wird wo benötigt?(da war gedacht dass wir im Statistikmenü ein Button reset hinzufügen)  
+--- Ok, das muss dann noch im entsprechenden Kapitel im Entwurfsheft angemerkt werden.
 - auch List anstatt ArrayList(done)
-- StatistikModel muss global verfügbar sein und einfach editierbar sein, z.B. playTime hinzufügen über nur eine Methode(alle statistiken sind über setMethoden editierbar)
+- StatistikModel muss global verfügbar sein und einfach editierbar sein, z.B. playTime hinzufügen über nur eine Methode(alle statistiken sind über setMethoden editierbar)  
+--- set Methoden braucht man doch garnicht, innerhalb des Spielablaufs werden solche Werte immer nur erhöht. Das Initialisieren der Werde passiert ja eh innerhalb der Klasse, da brauch man also auch keine setter. Es ist umständlich dann für eine Änderung zwei verschiedene Methoden aufrufen zu müssen. 
 - es müssen auch alle Statistiken hier stehen, die wir haben wollen. Also z.B. verzauberte Lämmer usw. In der Implementierungsphase geht das nicht mehr(wozu braucht man Anzahl der verzauberten Lämmer ??? welche Statistiken fehlen noch ? )
 - successRate kannst du nicht einfach so abspeichern, sondern #versuche insgesamt und #versuche bestanden. getSuccessRate gibt dann den quotienten wieder.(done)
 - Liste von bestandenen Leveln ist überflüssig, da reicht ein einzelner Integer( done ,levelId verwendet anstatt level )
