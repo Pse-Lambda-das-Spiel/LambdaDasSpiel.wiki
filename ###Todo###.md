@@ -26,10 +26,13 @@ _______________________
 - Änderung Drag&Drop Funktionalität
 
 _______________________
-Frage: Wenn jetzt z.B. Profil oder Sprache geändert wird muss das (praktisch überall) geupdatet werden. Dann muss ich in den Klassen alle GUI-Elemente, die so verändert werden, als globale Variable hinschreiben (um sie in der update Methode noch ansprechbar zu machen)? Seh ich das so richtig?
+Frage: Wenn jetzt z.B. Profil oder Sprache geändert wird muss das (praktisch überall) geupdatet werden. Dann muss ich in den Klassen alle GUI-Elemente, die so verändert werden, als globale Variable hinschreiben (um sie in der update Methode noch ansprechbar zu machen)? Seh ich das so richtig?   
+--- Sprache usw können eh nur geändert werden, wenn man sich ausloggt. D.h. dann könnte man bei jedem Einloggen die ViewController neu instanziieren oder eben ne extra updateLanguage Methode hinzufügen. Die normale update-Methode in den verschiedenen VCs war ja zum Übergang zwischen den VCs gedacht und ist garnicht static. D.h. man könnte auch bei jedem update-Aufruf schauen ob das Profil geändert wurde und dann entsprechend die GUI-Elemente anpassen.
 
 Und noch was: Methoden von Interfaces müssen ja nochmal in die implementierenden Klassen geschrieben werden(muss ich noch machen). Kann man davon ausgehen, dass alle eine leere default Implementierung haben, sodass man z.B. update-Methoden, die man nicht benötigt, nicht hinschreiben muss? Oder wie soll
-ich das machen?
+ich das machen?   
+--- Wenn du das so bei der Beschreibung im Entwurfsheft angibst, sollte das kein Problem sein. Ist auch in einigen Fällen so schon im Heft, also "In der Standard-Implementierung ...". Sonst kann man immernoch im UML-Diagramm ne Notiz hinzufügen, aber Notizen würde ich eher nur so wenige wie möglich machen.
+
 _______________________
 
 UPDATE  
@@ -52,7 +55,8 @@ ProfileModel:
 - purchased: int[] noch mit Shop-Kram abstimmen, lieber über enum oä damit klar ist was gemeint ist
 - musicOn im settingsmodel(wird aber nur vom Hauptmenü geändert. Ist so einfacher, kann man auch ändern)
 - ProfileModelObserver dazu? und entsprechend ein ProfileView, welches genau ein Profil anzeigt
-(für was den ProfileView?, habs jetzt ohne gemacht)
+(für was den ProfileView?, habs jetzt ohne gemacht)  
+--- Mach doch am besten ne eigene View Klasse, die genau ein Profil im ProfileSelection Menü anzeigt (vll inklusive Controller Zeugs). Das ist dann gut gekapselt und auch einfacher aufrufbar vom ProfileSelectionVC, da erstellst du nur mehrere dieser ProfileViewController und die regeln dann alles selber.
 
 ProfileManager:
 - Profil-Editierung muss nicht das gesamte Profil ersetzen, sondern braucht nur die konkreten Variablen im ProfilModel ändern welche dann übers Observable Muster an die View weitergegeben werden
@@ -60,7 +64,8 @@ ProfileManager:
 
 ProfileSelection:
 - muss die Profilidentifizierung über den Namen als string gehen? das geht besser über eine Referenz zu einer ProfileModel Klasse, da gibts pro Profil ja auch nur genau eine Klasse
-(Kann ich ändern. Seh aber eigentlich keinen Grund dafür, außer vllt. dass es "schöner" aussieht)
+(Kann ich ändern. Seh aber eigentlich keinen Grund dafür, außer vllt. dass es "schöner" aussieht)  
+--- Also du müsstest dann halt die ganze Liste durchgehen und die Strings vergleichen, selbst mit ner Map muss der da evtl Vergleiche oder Berechnungen durchführen (ist zwar nicht viel, aber trotzdem nicht nötig). Wann braucht man getProfile(name: String) überhaupt? Wenn ich das richtig sehe läd doch jeder VC die Profil-Info, die es benötigt, über ProfileManager.getManager().getCurrentProfile().get...() selber, es interessiert ja nur das aktuelle Profil.
 
 ProfilEdit:
 (habs jetzt in 3 Teile gesplittet)
