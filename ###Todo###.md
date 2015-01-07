@@ -15,6 +15,7 @@ https://github.com/libgdx/libgdx/wiki/Reading-&-writing-JSON
 * Achievementmenü
 * Statistikmenü(Farid)
 * Introduction
+* Ladebildschirm: Assets etc
 
 Generell: UML-Diagramme + Dokumentation + Entwurfsentscheidungen + Sequenzdiagramme falls nötig
 
@@ -46,18 +47,19 @@ _______________________
 
 UPDATE  
 LevelModel:
-- Level.levels static, besser List als ArrayList, Elemente können nicht über [] operator erreicht werden
-- Level Einschränkungen: mögliche Red Strategien, Anfangsterm usw
-- levelinfo nicht als Array, sondern als Member-Variable im Level mit Typ einer Enumeration
-- hints
-- lieber eine eigene Methode zum Laden der Level (inklusive Progress?)
-- braucht man currentLevel? wenn überhaupt static, dann ist aber ViewController.update Methode überflüssig
+- Level Einschränkungen: mögliche Red Strategien, Anfangsterm, benutzbare Elemente (Variable, Abstraktion, Applikation/Klammern) müssen auch noch im LevelModel gespeichert sein
+- keine Klammern hinter Status in der Notiz public enum Status
+- LambdaTerm muss LambdaRoot sein, Wurzel eines gültigen Terms ist immer eine LambdaRoot
+- lieber eine eigene Methode zum Laden der Level (inklusive Progress). Entweder nur Meta-Daten im Ladebildschirm laden und Level erst wenn sie gestartet werden. Oder alle Level komplett im Ladebildschirm zu Beginn laden.
+- Level brauchen keine setter-Methoden für Dinge, die direkt aus der Datei geladen werden. Da kann die static lade-Methode die privaten Member-Variablen vom Level direkt ansprechen. Oder per private Konstruktor.
+- Haben wir eine eigene Musik-Datei pro Level? Das braucht ziemlich viel Speicherplatz und Arbeit, besser wenn wir pro Difficulty eine Musik/ Hintergrundbildschirm haben. Musik und Hintergrundbilder, die man im Shop kaufen kann, werden doch eh nur in der Sandbox verwendet oder? Sonst brauchen wir auch keine verschiedene Musik pro Difficulty.
+- LevelStatus als private Member-Variable und ne getter-Methode dazu
+- Es gibt nicht nur ein Sprite, sondern verschiedene Sprites für Lämmer mit/ ohne Zauberstab und Edelsteine. Die sind aber auch nicht level-spezifisch sondern müssen iwo anders gehandhabt werden.
+- Sandbox ist eine eigene Instanz vom Level-Typ, die im Progamm gehardcoded wird. Alle anderen Level werden in json Dateien gespeichert. D.h. das Sandbox-LevelModel muss irgendwo instanziiert werden und auch ansprechbar sein. Am einfachsten ist es, wenn das einfach Teil der levels-Liste ist.
+- Tutorial-Nachrichten sind auch mit dem Level verbunden, d.h. die müssen auch iwie im LevelModel vorkommen
 
 LevelViewController:
-- braucht keine Referenz zu einem bestimmten LevelModel, weil alle Level global in Level.levels gespeichert werden
-- wozu toMainmenu() methode? Funktionalität für ViewController-Wechsel geht über getGame().setScreen(neuer ViewController)
-- levelinfo Parameter in update Methode überflüssig, weil levelinfo in jedem Level einzeln gespeichert werden
-- startLevel Methode braucht als Parameter LevelModel und hat keinen Rückgabewert. ViewController-Wechsel s.o.
+- nenn es mal LevelSelectionController oder so, sonst hört es sich so an, also ob das die View zu einem einzigen Level wäre
 - sollte Unterklasse von Controller sein
 
 ProfileModel:
@@ -79,18 +81,29 @@ ProfileSelection:
 ProfilEdit:
 (habs jetzt in 3 Teile gesplittet)
 
-Item:
-- gib dem mal einen genaueren Namen, z.B. ShopItem oder so, Sound sind eher Music, Image auch BackgroundImage
-- und was du schon selber geschrieben hast. Laden halt ganz am Anfang während eine Progressbar abläuft. Und die vom Editor- und ReductionViewController aus muss es erreichbar sein
+ShopItemModel:  
+- wie/ wann werden die geladen?
+- wie kann man sie vom Editor- und Reduktionsmodus aus ansprechen?
+
+ShopItemViewController:  
+- bekommt selber ein Event, wenn es geklickt wurde, und aktiviert/ kauft sich dann selber. Also braucht die Funktionalität dazu nicht im ShopViewController stehen
+- Unterklasse von Actor (libgdx-Klasse. Schau dir dazu am besten den scene2d Kram vom libgdx an)
+- müsste im Konstruktor das ShopItemModel bekommen, welches es anzeigt
+
+DropDownMenuViewController:
+- brauchst du garnicht mit generics machen. Es interessiert das Dropdownmenu ja nicht von welchem Typ die ShopItems sind, die es anzeigt. Alle Funktionalität der items die vom Dropdownmenu aus also erreichbar sein muss, muss dann in der ShopItemModel Klasse stehen und nicht in den konkreten Unterklassen.
+- bekommt im Konstruktor mitgeteilt, welche Items es anzeigen soll, und eine Beschreibung ("Musik" usw)
+- update Methode wofür?
 
 ShopModel:
-- braucht noch aktuell aktivierte items
-- List besser als ArrayList
-- brauchst keine Assoziation wenn du schon die einzelnen Items als Member-Variablen in ner Liste hast
+- den Status der Items über nen Array zu regeln ist nicht so elegant, wenn viele Zellen unbenutzt bleiben, weil es Lücken in den ItemIds gibt. Also entweder werden die item ids von 0-n hochgezählt unabhägig davon, welchen Typ es hat (finde ich besser), oder du musst ne Map machen, die ids auf status mapped.
+- du brauchst nicht mehrere Member-Variablen für verschiedene Dropdownmenüs, sondern am besten eine Liste von dropdownmenus. Es ist ja außer bei der Initialisierung nicht wichtig, was für items das dropdownmenü anzeigt, weil die Items die Funktionalität selber haben.
+- Laden der Meta-Daten zu den ShopItems fehlt noch
+- +ItemStatus wofür?
+- wenn du hier ne Liste von ShopItemModels machst, dann brauchst du auch kein Array für den Status der Items, wenn das ShopItemModel ne Member-Variable status hat.
 
 ShopViewController:
-- update, toMainmenu s.o.
-- wie ist gespeichert, welche Dropdown-Menüs geöffnet sind
+- Kauf und Aktivier Funktionalität besser in den Shop-Items selber.
 
 StatistikModel:
 - english(done)
