@@ -51,14 +51,14 @@ LevelModel:
 - keine Klammern hinter Status in der Notiz public enum Status *mein fehler*
 - LambdaTerm muss LambdaRoot sein, Wurzel eines gültigen Terms ist immer eine LambdaRoot *geändert*
 - lieber eine eigene Methode zum Laden der Level (inklusive Progress). Entweder nur Meta-Daten im Ladebildschirm laden und Level erst wenn sie gestartet werden. Oder alle Level komplett im Ladebildschirm zu Beginn laden.
-- Level brauchen keine setter-Methoden für Dinge, die direkt aus der Datei geladen werden. Da kann die static lade-Methode die privaten Member-Variablen vom Level direkt ansprechen. Oder per private Konstruktor. *Setter werden ja vom Shop aus aufgerufen*
-- Haben wir eine eigene Musik-Datei pro Level? Das braucht ziemlich viel Speicherplatz und Arbeit, besser wenn wir pro Difficulty eine Musik/ Hintergrundbildschirm haben. Musik und Hintergrundbilder, die man im Shop kaufen kann, werden doch eh nur in der Sandbox verwendet oder? Sonst brauchen wir auch keine verschiedene Musik pro Difficulty. *Musik und Image für Sandbox, ansonsten ein Image und Sound pro Schwierigkeitsgrad*
+- Level brauchen keine setter-Methoden für Dinge, die direkt aus der Datei geladen werden. Da kann die static lade-Methode die privaten Member-Variablen vom Level direkt ansprechen. Oder per private Konstruktor. **Setter werden ja vom Shop aus aufgerufen**
+- Haben wir eine eigene Musik-Datei pro Level? Das braucht ziemlich viel Speicherplatz und Arbeit, besser wenn wir pro Difficulty eine Musik/ Hintergrundbildschirm haben. Musik und Hintergrundbilder, die man im Shop kaufen kann, werden doch eh nur in der Sandbox verwendet oder? Sonst brauchen wir auch keine verschiedene Musik pro Difficulty. **Musik und Image für Sandbox, ansonsten ein Image und Sound pro Schwierigkeitsgrad**
 - LevelStatus als private Member-Variable und ne getter-Methode dazu *Überleg grad, ob man das überhaupt benötigt, oder ob man mit dem Fortschrittsinteger vom Profil einfach hochzählen kann*
 - Es gibt nicht nur ein Sprite, sondern verschiedene Sprites für Lämmer mit/ ohne Zauberstab und Edelsteine. Die sind aber auch nicht level-spezifisch sondern müssen iwo anders gehandhabt werden. *das Sprite war eigentlich auch für den Shop gedacht, aber ja, auch da sollte man ja mehrere ändern können :s*
-- Sandbox ist eine eigene Instanz vom Level-Typ, die im Progamm gehardcoded wird. Alle anderen Level werden in json Dateien gespeichert. D.h. das Sandbox-LevelModel muss irgendwo instanziiert werden und auch ansprechbar sein. Am einfachsten ist es, wenn das einfach Teil der levels-Liste ist. *Was meinst mit "teil der Levels-Liste? Hatte mir gedacht, dass die Sandbox immer der Head ist*
-- Tutorial-Nachrichten sind auch mit dem Level verbunden, d.h. die müssen auch iwie im LevelModel vorkommen *Also? String? Image? hatten wir da was festgelegt?*
+- Sandbox ist eine eigene Instanz vom Level-Typ, die im Progamm gehardcoded wird. Alle anderen Level werden in json Dateien gespeichert. D.h. das Sandbox-LevelModel muss irgendwo instanziiert werden und auch ansprechbar sein. Am einfachsten ist es, wenn das einfach Teil der levels-Liste ist. **Was meinst mit "teil der Levels-Liste? Hatte mir gedacht, dass die Sandbox immer der Head ist**
+- Tutorial-Nachrichten sind auch mit dem Level verbunden, d.h. die müssen auch iwie im LevelModel vorkommen **Also? String? Image? hatten wir da was festgelegt?**
 
-LevelViewController: *geändert*
+LevelViewController: **geändert**
 - nenn es mal LevelSelectionController oder so, sonst hört es sich so an, also ob das die View zu einem einzigen Level wäre
 - sollte Unterklasse von Controller sein
 
@@ -83,7 +83,7 @@ ProfilEdit:
 
 ShopItemModel:  
 - wie/ wann werden die geladen?
-- wie kann man sie vom Editor- und Reduktionsmodus aus ansprechen? *sie werden in die Sandbox gesetzt (Setter vom Level)*
+- wie kann man sie vom Editor- und Reduktionsmodus aus ansprechen? **sie werden in die Sandbox gesetzt (Setter vom Level)**
 
 ShopItemViewController:  
 - bekommt selber ein Event, wenn es geklickt wurde, und aktiviert/ kauft sich dann selber. Also braucht die Funktionalität dazu nicht im ShopViewController stehen
@@ -93,7 +93,7 @@ ShopItemViewController:
 DropDownMenuViewController:
 - brauchst du garnicht mit generics machen. Es interessiert das Dropdownmenu ja nicht von welchem Typ die ShopItems sind, die es anzeigt. Alle Funktionalität der items die vom Dropdownmenu aus also erreichbar sein muss, muss dann in der ShopItemModel Klasse stehen und nicht in den konkreten Unterklassen.
 - bekommt im Konstruktor mitgeteilt, welche Items es anzeigen soll, und eine Beschreibung ("Musik" usw)
-- update Methode wofür? *copy&paste fehler*
+- update Methode wofür? **copy&paste fehler**
 
 ShopModel:
 - den Status der Items über nen Array zu regeln ist nicht so elegant, wenn viele Zellen unbenutzt bleiben, weil es Lücken in den ItemIds gibt. Also entweder werden die item ids von 0-n hochgezählt unabhägig davon, welchen Typ es hat (finde ich besser), oder du musst ne Map machen, die ids auf status mapped.
