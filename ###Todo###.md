@@ -48,12 +48,12 @@ _______________________
 UPDATE  
 LevelModel:
 - Level Einschränkungen: mögliche Red Strategien, Anfangsterm, benutzbare Elemente (Variable, Abstraktion, Applikation/Klammern) müssen auch noch im LevelModel gespeichert sein
-- keine Klammern hinter Status in der Notiz public enum Status *mein fehler*
-- LambdaTerm muss LambdaRoot sein, Wurzel eines gültigen Terms ist immer eine LambdaRoot *geändert*
+- keine Klammern hinter Status in der Notiz public enum Status **mein fehler**
+- LambdaTerm muss LambdaRoot sein, Wurzel eines gültigen Terms ist immer eine LambdaRoot **geändert**
 - lieber eine eigene Methode zum Laden der Level (inklusive Progress). Entweder nur Meta-Daten im Ladebildschirm laden und Level erst wenn sie gestartet werden. Oder alle Level komplett im Ladebildschirm zu Beginn laden.
 - Level brauchen keine setter-Methoden für Dinge, die direkt aus der Datei geladen werden. Da kann die static lade-Methode die privaten Member-Variablen vom Level direkt ansprechen. Oder per private Konstruktor. **Setter werden ja vom Shop aus aufgerufen**
 - Haben wir eine eigene Musik-Datei pro Level? Das braucht ziemlich viel Speicherplatz und Arbeit, besser wenn wir pro Difficulty eine Musik/ Hintergrundbildschirm haben. Musik und Hintergrundbilder, die man im Shop kaufen kann, werden doch eh nur in der Sandbox verwendet oder? Sonst brauchen wir auch keine verschiedene Musik pro Difficulty. **Musik und Image für Sandbox, ansonsten ein Image und Sound pro Schwierigkeitsgrad**
-- LevelStatus als private Member-Variable und ne getter-Methode dazu *Überleg grad, ob man das überhaupt benötigt, oder ob man mit dem Fortschrittsinteger vom Profil einfach hochzählen kann*
+- LevelStatus als private Member-Variable und ne getter-Methode dazu **Überleg grad, ob man das überhaupt benötigt, oder ob man mit dem Fortschrittsinteger vom Profil einfach hochzählen kann**
 - Es gibt nicht nur ein Sprite, sondern verschiedene Sprites für Lämmer mit/ ohne Zauberstab und Edelsteine. Die sind aber auch nicht level-spezifisch sondern müssen iwo anders gehandhabt werden. *das Sprite war eigentlich auch für den Shop gedacht, aber ja, auch da sollte man ja mehrere ändern können :s*
 - Sandbox ist eine eigene Instanz vom Level-Typ, die im Progamm gehardcoded wird. Alle anderen Level werden in json Dateien gespeichert. D.h. das Sandbox-LevelModel muss irgendwo instanziiert werden und auch ansprechbar sein. Am einfachsten ist es, wenn das einfach Teil der levels-Liste ist. **Was meinst mit "teil der Levels-Liste? Hatte mir gedacht, dass die Sandbox immer der Head ist**
 - Tutorial-Nachrichten sind auch mit dem Level verbunden, d.h. die müssen auch iwie im LevelModel vorkommen **Also? String? Image? hatten wir da was festgelegt?**
