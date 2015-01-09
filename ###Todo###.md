@@ -64,7 +64,7 @@ LevelViewController: **geändert**
 - sollte Unterklasse von Controller sein
 
 ProfileModel:
-- purchased: int[] noch mit Shop-Kram abstimmen, lieber über enum oä damit klar ist was gemeint ist
+- benötigt ShopModel anstatt purchased[]
 - musicOn im settingsmodel(wird aber nur vom Hauptmenü geändert. Ist so einfacher, kann man auch ändern)
 - ProfileModelObserver dazu? und entsprechend ein ProfileView, welches genau ein Profil anzeigt
 (für was den ProfileView?, habs jetzt ohne gemacht)  
