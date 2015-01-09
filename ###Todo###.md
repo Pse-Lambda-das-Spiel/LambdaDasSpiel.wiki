@@ -15,7 +15,8 @@ https://github.com/libgdx/libgdx/wiki/Reading-&-writing-JSON
 * Achievementmenü
 * Statistikmenü(Farid)
 * Introduction
-* Ladebildschirm: Assets etc
+* Ladebildschirm: Assets etc https://github.com/libgdx/libgdx/wiki/Managing-your-assets  
+eigenen Asset-Manager oder default manager verwenden ?
 
 Generell: UML-Diagramme + Dokumentation + Entwurfsentscheidungen + Sequenzdiagramme falls nötig
 
