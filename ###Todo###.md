@@ -28,25 +28,16 @@ _______________________
 - Änderung Drag&Drop Funktionalität
 
 _______________________
-Frage: Wenn jetzt z.B. Profil oder Sprache geändert wird muss das (praktisch überall) geupdatet werden. Dann muss ich in den Klassen alle GUI-Elemente, die so verändert werden, als globale Variable hinschreiben (um sie in der update Methode noch ansprechbar zu machen)? Seh ich das so richtig?   
---- Sprache usw können eh nur geändert werden, wenn man sich ausloggt. D.h. dann könnte man bei jedem Einloggen die ViewController neu instanziieren oder eben ne extra updateLanguage Methode hinzufügen. Die normale update-Methode in den verschiedenen VCs war ja zum Übergang zwischen den VCs gedacht und ist garnicht static. D.h. man könnte auch bei jedem update-Aufruf schauen ob das Profil geändert wurde und dann entsprechend die GUI-Elemente anpassen.  
---- Ah, sorry. Ich hab normale Attribute gemeint nichts mit static und mit update meinte ich jetzt die notify Methoden. Dass dann praktisch jeder VC den ProfileModelObserver implementiert. Heißt z.B. der Settings-vc hat ne SettingsModel-Variable und die einzelnen Label und so. Beim changedProfile(p)-Aufruf würde es dann settings.removeObserver(this);settings=p.getSettings; settings.addObserver(this) aufrufen (und halt noch die Anzeige anpassen). Hab ich so gedacht.
-Man könnte aber auch alles nochmal neu laden.(könnte evtl. zu lange dauern, da man ja praktisch das  komplette Spiel neu startet)  
---- Du meinst ProfileManagerObserver, oder? Sonst würde die Referenz in den VCs zum ProfileModel beim Profilwechsel verloren gehen. Dann passen wir noch alle VCs darauf an.  
---- Ja, meinte ich. Aber mit neu laden würde es halt auch gehen und würde uns Arbeit sparen, da man in den Diagrammen und so nicht alle Labels usw. angeben müsste. Und zu dem was du beim StatistikModel
-zu globalen ansprechbar gesagt hast: Das würd ja dann wenns fertig ist auch eine Variable
-im ProfileModel. Das würde man dann wohl auch (wo es häufig gebraucht wird) als Variable in die Klasse schreiben und bei changedProfile einfach durch das des neuen Profils ersetzten.
-(Ach ja, soll man eigentlich bei den observer Methoden Parameter übergeben? z.B. bei changedProfile das neue Profil als Parameter. Macht es einfacher da man das ja sowieso haben will. Aber in MVC soll ja glaub das View die Sachen selbst anfordern)  
---- Jo es gibt aber auch verschiedene MVC Typen und der Betreuer meinte auch, dass MVC garnicht so genau definiert ist. Also ist es denke ich ok wenn wir das so machen.  
---- Äh.. ich glaub ich machs doch ohne die Parameter. Das ist ja nur eine Zeile mehr und z.B. changedProfile muss ja beim Settings-VC das SettingsModel nicht nur ersetzen, sondern halt auch noch die Anzeige updaten. Dafür könnte man dann die ObserverMethoden vom SettingsModel aufrufen, für die man dann wieder den Parameter selbst holen müsste. Ohne Parameter würde das wesentlich schöner gehen. Man könnte dann auch zum initialisieren des Ganzen im Konstruktor einfach changedProfile() verwenden. (und in dem Fall sogar Code-Zeilen sparen)
 
-Und noch was: Methoden von Interfaces müssen ja nochmal in die implementierenden Klassen geschrieben werden(muss ich noch machen). Kann man davon ausgehen, dass alle eine leere default Implementierung haben, sodass man z.B. update-Methoden, die man nicht benötigt, nicht hinschreiben muss? Oder wie soll
-ich das machen?   
---- Wenn du das so bei der Beschreibung im Entwurfsheft angibst, sollte das kein Problem sein. Ist auch in einigen Fällen so schon im Heft, also "In der Standard-Implementierung ...". Sonst kann man immernoch im UML-Diagramm ne Notiz hinzufügen, aber Notizen würde ich eher nur so wenige wie möglich machen.
-
-_______________________
-
-UPDATE  
+UPDATE 
+AssetModel:
+Machen wir das Laden von mit dem Teil? Wenn ja:
+- Wie spricht man das AssetModel an?
+- Speichert man dann z.B. im ProfileModel den Avatar als den entsprechenden Key der Map?
+- Eventuell dort die Sprachpakete laden + Weiß nicht wie verschiedene Sprachen mit den Tutorial Messages funktionieren.
+- Wie würde man jetzt z.B. alle Avatare bekommen? Es müssten ja alle Keys schon vorher bekannt sein.
+Eine eigene Map für Avatare etc. würde dafür sorgen, dass man einfach alle was im avatar ordner usw. ist dort reinläd(Dateiname = Key?). Was das Ganze dann einfach erweiterbar machen würde.
+ 
 LevelModel:
 - Level Einschränkungen: mögliche Red Strategien, Anfangsterm, benutzbare Elemente (Variable, Abstraktion, Applikation/Klammern) müssen auch noch im LevelModel gespeichert sein
 - keine Klammern hinter Status in der Notiz public enum Status **mein fehler**
@@ -64,8 +55,7 @@ LevelViewController: **geändert**
 - sollte Unterklasse von Controller sein
 
 ProfileModel:
-- benötigt ShopModel anstatt purchased[]
-- musicOn im settingsmodel(wird aber nur vom Hauptmenü geändert. Ist so einfacher, kann man auch ändern)
+- benötigt ShopModel anstatt purchased[] (soll man die Coins auch ins ShopModel verlegen?)
 - ProfileModelObserver dazu? und entsprechend ein ProfileView, welches genau ein Profil anzeigt
 (für was den ProfileView?, habs jetzt ohne gemacht)  
 --- Mach doch am besten ne eigene View Klasse, die genau ein Profil im ProfileSelection Menü anzeigt (vll inklusive Controller Zeugs). Das ist dann gut gekapselt und auch einfacher aufrufbar vom ProfileSelectionVC, da erstellst du nur mehrere dieser ProfileViewController und die regeln dann alles selber.
@@ -77,10 +67,9 @@ ProfileManager:
 ProfileSelection:
 - muss die Profilidentifizierung über den Namen als string gehen? das geht besser über eine Referenz zu einer ProfileModel Klasse, da gibts pro Profil ja auch nur genau eine Klasse
 (Kann ich ändern. Seh aber eigentlich keinen Grund dafür, außer vllt. dass es "schöner" aussieht)  
---- Also du müsstest dann halt die ganze Liste durchgehen und die Strings vergleichen, selbst mit ner Map muss der da evtl Vergleiche oder Berechnungen durchführen (ist zwar nicht viel, aber trotzdem nicht nötig). Wann braucht man getProfile(name: String) überhaupt? Wenn ich das richtig sehe läd doch jeder VC die Profil-Info, die es benötigt, über ProfileManager.getManager().getCurrentProfile().get...() selber, es interessiert ja nur das aktuelle Profil.
-
-ProfilEdit:
-(habs jetzt in 3 Teile gesplittet)
+--- Also du müsstest dann halt die ganze Liste durchgehen und die Strings vergleichen, selbst mit ner Map muss der da evtl Vergleiche oder Berechnungen durchführen (ist zwar nicht viel, aber trotzdem nicht nötig). Wann braucht man getProfile(name: String) überhaupt? Wenn ich das richtig sehe läd doch jeder VC die Profil-Info, die es benötigt, über ProfileManager.getManager().getCurrentProfile().get...() selber, es interessiert ja nur das aktuelle Profil.  
+--- Ja, getProfile braucht man nicht. Die Liste müsste man ja trotzdem immer durch gehen, um auch sicherzustellen, ob das Profil das man bei setProfile angibt auch wirklich eins von den in der profiles-
+Liste ist. So wie ich es gemacht hab, kann man halt praktisch nichts falsch machen. (2 Profile mit gleichem Namen, mehr profile als erlaubt etc.)
 
 ShopItemModel:  
 - wie/ wann werden die geladen?
@@ -123,3 +112,22 @@ Generell:
 - Zu jeder Unterklasse von Observable braucht es ein eigenes Observer-Interface, das entsprechende update-Methoden enthält. Das Observer-Interface ist dann der Generics-Typ im Observable. Bsp: ReductionModel kann überwacht werden mit einem Interface ReductionModelObserver, deshalb ist ReductionModel eine Unterklasse von Observable<'ReductionModelObserver>
 - Wenn ihr mit Latex-Dokumentationen anfangt, dann auf alle möglichen Exceptions achten. Vll auch ne eigene Exception-Unterklasse erstellen wenn nötig.
 - Kopiert einfach die Formatierung von der Latex-Dokumentation, die schon da ist, und passt das dann so an wie ihr es braucht, dann ist es einheitlich.
+
+
+
+_______________________
+Frage: Wenn jetzt z.B. Profil oder Sprache geändert wird muss das (praktisch überall) geupdatet werden. Dann muss ich in den Klassen alle GUI-Elemente, die so verändert werden, als globale Variable hinschreiben (um sie in der update Methode noch ansprechbar zu machen)? Seh ich das so richtig?   
+--- Sprache usw können eh nur geändert werden, wenn man sich ausloggt. D.h. dann könnte man bei jedem Einloggen die ViewController neu instanziieren oder eben ne extra updateLanguage Methode hinzufügen. Die normale update-Methode in den verschiedenen VCs war ja zum Übergang zwischen den VCs gedacht und ist garnicht static. D.h. man könnte auch bei jedem update-Aufruf schauen ob das Profil geändert wurde und dann entsprechend die GUI-Elemente anpassen.  
+--- Ah, sorry. Ich hab normale Attribute gemeint nichts mit static und mit update meinte ich jetzt die notify Methoden. Dass dann praktisch jeder VC den ProfileModelObserver implementiert. Heißt z.B. der Settings-vc hat ne SettingsModel-Variable und die einzelnen Label und so. Beim changedProfile(p)-Aufruf würde es dann settings.removeObserver(this);settings=p.getSettings; settings.addObserver(this) aufrufen (und halt noch die Anzeige anpassen). Hab ich so gedacht.
+Man könnte aber auch alles nochmal neu laden.(könnte evtl. zu lange dauern, da man ja praktisch das  komplette Spiel neu startet)  
+--- Du meinst ProfileManagerObserver, oder? Sonst würde die Referenz in den VCs zum ProfileModel beim Profilwechsel verloren gehen. Dann passen wir noch alle VCs darauf an.  
+--- Ja, meinte ich. Aber mit neu laden würde es halt auch gehen und würde uns Arbeit sparen, da man in den Diagrammen und so nicht alle Labels usw. angeben müsste. Und zu dem was du beim StatistikModel
+zu globalen ansprechbar gesagt hast: Das würd ja dann wenns fertig ist auch eine Variable
+im ProfileModel. Das würde man dann wohl auch (wo es häufig gebraucht wird) als Variable in die Klasse schreiben und bei changedProfile einfach durch das des neuen Profils ersetzten.
+(Ach ja, soll man eigentlich bei den observer Methoden Parameter übergeben? z.B. bei changedProfile das neue Profil als Parameter. Macht es einfacher da man das ja sowieso haben will. Aber in MVC soll ja glaub das View die Sachen selbst anfordern)  
+--- Jo es gibt aber auch verschiedene MVC Typen und der Betreuer meinte auch, dass MVC garnicht so genau definiert ist. Also ist es denke ich ok wenn wir das so machen.  
+--- Äh.. ich glaub ich machs doch ohne die Parameter. Das ist ja nur eine Zeile mehr und z.B. changedProfile muss ja beim Settings-VC das SettingsModel nicht nur ersetzen, sondern halt auch noch die Anzeige updaten. Dafür könnte man dann die ObserverMethoden vom SettingsModel aufrufen, für die man dann wieder den Parameter selbst holen müsste. Ohne Parameter würde das wesentlich schöner gehen. Man könnte dann auch zum initialisieren des Ganzen im Konstruktor einfach changedProfile() verwenden. (und in dem Fall sogar Code-Zeilen sparen)
+
+Und noch was: Methoden von Interfaces müssen ja nochmal in die implementierenden Klassen geschrieben werden(muss ich noch machen). Kann man davon ausgehen, dass alle eine leere default Implementierung haben, sodass man z.B. update-Methoden, die man nicht benötigt, nicht hinschreiben muss? Oder wie soll
+ich das machen?   
+--- Wenn du das so bei der Beschreibung im Entwurfsheft angibst, sollte das kein Problem sein. Ist auch in einigen Fällen so schon im Heft, also "In der Standard-Implementierung ...". Sonst kann man immernoch im UML-Diagramm ne Notiz hinzufügen, aber Notizen würde ich eher nur so wenige wie möglich machen.
