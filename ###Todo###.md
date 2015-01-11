@@ -28,6 +28,8 @@ _______________________
 - Änderung Drag&Drop Funktionalität
 
 _______________________
+Vorschlag: Wir können es so machen, dass alle VC's "nach" dem Einloggen(Profilauswahl) einfach jedes
+mal, sobald man ein Profil wählt, neu initialisiert werden. Das heißt wir brauchen den ProfileManagerObserver nicht überall. Können wir ja in die Anmerkungen schreiben, dass das zur Übersichtlichkeit gemacht wurde und wir es evtl.(falls es zu lange dauert) durch updates durch den P.M.Observer ersetzen.
 
 UPDATE 
 AssetModel:
