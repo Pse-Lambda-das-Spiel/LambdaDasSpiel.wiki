@@ -29,8 +29,9 @@ _______________________
 
 _______________________
 Frage: Ist es erlaubt (/soll man es so machen) von wegen MVC, dass man z.B. die stage erst beim Aufruf
-initialisiert. Also erst durch onShow(). Ich bin praktisch davon ausgegangen, dass z.B. eine Profiländerung per Observer alle MVC updaten muss.
-Oder z.B. der Münzenstand im Hauptmenü. Ich dachte er sollte permanent per Observer vom Profil aktualisiert werden. Kann man das auch praktisch erst durch beim Aufrufen machen? Wenn ja würd ich ziemlich viel von dem Observer-Scheiß bei mir nicht brauchen. 
+initialisiert. Also erst durch show(). Ich bin praktisch davon ausgegangen, dass z.B. eine Profiländerung per Observer alle VC updaten muss.
+Oder z.B. der Münzenstand im Hauptmenü. Ich dachte er sollte permanent per Observer vom Profil aktualisiert werden. Kann man das auch praktisch erst durch beim Aufrufen machen? Wenn ja würd ich ziemlich viel von dem Observer-Scheiß bei mir nicht brauchen.
+Antwort bitte :) Ohne zu wissen wie wir das machen, kann ich mein Zeug nicht wirklich beenden.
 
 UPDATE 
 
