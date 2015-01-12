@@ -28,19 +28,12 @@ _______________________
 - Änderung Drag&Drop Funktionalität
 
 _______________________
-Vorschlag: Wir können es so machen, dass alle VC's "nach" dem Einloggen(Profilauswahl) einfach jedes
-mal, sobald man ein Profil wählt, neu initialisiert werden. Das heißt wir brauchen den ProfileManagerObserver nicht überall. Können wir ja in die Anmerkungen schreiben, dass das zur Übersichtlichkeit gemacht wurde und wir es evtl.(falls es zu lange dauert) durch updates durch den P.M.Observer ersetzen. (Oder evtl. auch bei der ProfileEditierung/Erstellung.) Sonst muss man halt überall
-Labels etc. die verändert werden müssen, sobald sich das Profil/die Sprache ändert, angeben
+Frage: Ist es erlaubt (/soll man es so machen) von wegen MVC, dass man z.B. die stage erst beim Aufruf
+initialisiert. Also erst durch onShow(). Ich bin praktisch davon ausgegangen, dass z.B. eine Profiländerung per Observer alle MVC updaten muss.
+Oder z.B. der Münzenstand im Hauptmenü. Ich dachte er sollte permanent per Observer vom Profil aktualisiert werden. Kann man das auch praktisch erst durch beim Aufrufen machen? Wenn ja würd ich ziemlich viel von dem Observer-Scheiß bei mir nicht brauchen. 
 
 UPDATE 
-AssetModel:
-Machen wir das Laden von mit dem Teil? Wenn ja:
-- Wie spricht man das AssetModel an?
-- Speichert man dann z.B. im ProfileModel den Avatar als den entsprechenden Key der Map?
-- Eventuell dort die Sprachpakete laden + Weiß nicht wie verschiedene Sprachen mit den Tutorial Messages funktionieren.
-- Wie würde man jetzt z.B. alle Avatare bekommen? Es müssten ja alle Keys schon vorher bekannt sein.
-Eine eigene Map für Avatare etc. würde dafür sorgen, dass man einfach alle was im avatar ordner usw. ist dort reinläd(Dateiname = Key?). Was das Ganze dann einfach erweiterbar machen würde.
- 
+
 LevelModel:
 - Level Einschränkungen: mögliche Red Strategien, Anfangsterm, benutzbare Elemente (Variable, Abstraktion, Applikation/Klammern) müssen auch noch im LevelModel gespeichert sein
 - keine Klammern hinter Status in der Notiz public enum Status **mein fehler**
