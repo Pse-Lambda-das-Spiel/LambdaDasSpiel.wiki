@@ -6,8 +6,9 @@
 4. Datenstrukturen: Robert Vorarbeit, Absprache mit Kay (Skype)
 5. Dynamische Modelle: Florian sein Sequenzdiagramm (für Präsentation), weitere?!?  
 
--Ich mach noch mind. 1 für Profilerstellung/bearbeitung, weiß aber grad nicht wie man 
-im Sequenzdiagramm Buttonklicks und die Popups darstellt.
+-Ich mach noch mind. 1 für Profilerstellung/bearbeitung.
+update: Hab jetzt eins so simple wie möglich gemacht. Ich kann noch mehr machen, aber allein
+eine Sache am Profil zu bearbeiten artet so aus, dass ich bestimmt die Zeit irgendwo anderst besser investieren könnte.
 
 6. Gloassar: UML, LibGDX, Klassendiagramm, Entwurfsmuster, ID...(Farid)
 7. Anhang: Diagramme nach Package sortiert
