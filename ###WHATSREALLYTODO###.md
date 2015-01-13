@@ -5,6 +5,9 @@
 3. Feinentwurf: Jeder seins fertig machen, aber nicht zu lange damit aufhalten!
 4. Datenstrukturen: Robert Vorarbeit, Absprache mit Kay (Skype)
 5. Dynamische Modelle: Florian sein Sequenzdiagramm (für Präsentation), weitere?!?
+-Ich mach noch mind. 1 für Profilerstellung/bearbeitung, weiß aber grad nicht wie man 
+im Sequenzdiagramm Buttonklicks und die Popups darstellt.
+
 6. Gloassar: UML, LibGDX, Klassendiagramm, Entwurfsmuster, ID...(Farid)
 7. Anhang: Diagramme nach Package sortiert
 
