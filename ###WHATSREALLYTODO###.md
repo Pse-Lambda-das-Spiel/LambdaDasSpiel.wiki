@@ -1,0 +1,23 @@
+1. Introduction: Robert (bitte Korrekturlesen, wer grad Zeit hat)
+2. Grobentwurf: Jeder seine Sachen einbringen inkl. Entwurfsentscheidungen etc.
+3. Feinentwurf: Jeder seins fertig machen, aber nicht zu lange damit aufhalten!
+4. Datenstrukturen: Robert Vorarbeit, Absprache mit Kay (Skype)
+5. Dynamische Modelle: Florian sein Sequenzdiagramm (für Präsentation), weitere?!?
+7. Gloassar: UML, LibGDX, Klassendiagramm, Entwurfsmuster, ID...
+8. Anhang: Diagramme nach Package sortiert
+
+6. gestrichene Wunschkriterien? (ACHTUNG: Punkt 6. wurde entfernt und war vorher Implementierungsplan)
+
+zu 3.) 
+
+- packt euer Zeug rein, Kay ordnet danach alles mit Struktur hin.
+
+- Alle Klassen, welche Actor als Superklasse haben implementieren draw()
+
+- PopUpDialogViewController mit Attribut List<String> fehlt noch.
+
+- Im AssetModel alles byID abrufen können
+
+- AssetViewController (Ladebildschirm)
+
+- ALLE ViewController, die Daten zum Profil halten implementieren ProfileManagerObserver UND Methode changeProfile()
