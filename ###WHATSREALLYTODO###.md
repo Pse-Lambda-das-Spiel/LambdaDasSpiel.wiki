@@ -23,3 +23,10 @@ zu 3.)
 - AssetViewController (Ladebildschirm)
 
 - ALLE ViewController, die Daten zum Profil halten implementieren ProfileManagerObserver UND Methode changeProfile()
+
+_________
+von Observable muss man erben. Hab ich anscheinend bei meinem Zeug falsch gecopy-pasted.(Falls es jemand wiederrum von mir kopiert hat)
+
+Und im design steht auch das:
+"LambdaRoot extends LambdaTerm implements Observable<LambdaTermObserver>"
+Wenn man von Observable erben muss geht das ja nicht, oder vllt. kapier ich auch irgendwas nicht
