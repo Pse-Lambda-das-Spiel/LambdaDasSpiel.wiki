@@ -1,4 +1,6 @@
-1. Introduction: Robert (bitte Korrekturlesen, wer grad Zeit hat)
+![WORK HARD](http://fc06.deviantart.net/fs71/i/2013/047/8/2/work_hard___black_edition_by_thebinarybee-d5v3zhf.jpg)
+
+1. Einleitung: Robert (bitte Korrekturlesen, wer grad Zeit hat)
 2. Grobentwurf: Jeder seine Sachen einbringen inkl. Entwurfsentscheidungen etc.
 3. Feinentwurf: Jeder seins fertig machen, aber nicht zu lange damit aufhalten!
 4. Datenstrukturen: Robert Vorarbeit, Absprache mit Kay (Skype)
