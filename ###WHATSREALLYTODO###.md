@@ -25,6 +25,8 @@ zu 3.)
 - ALLE ViewController, die Daten zum Profil halten implementieren ProfileManagerObserver UND Methode changeProfile()
 
 _________
+Existiert der Lehrermodus noch? Steht (noch?) nicht im Entwurf. Hab ihn aber schon aus dem SettingsModel etc. gelöscht.
+
 von Observable muss man erben. Hab ich anscheinend bei meinem Zeug falsch gecopy-pasted.(Falls es jemand wiederrum von mir kopiert hat)
 
 Und im design steht auch das:
