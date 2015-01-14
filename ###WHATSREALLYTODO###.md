@@ -5,7 +5,7 @@
 3. Feinentwurf: Jeder seins fertig machen, aber nicht zu lange damit aufhalten!
 4. Datenstrukturen: Robert Vorarbeit, Absprache mit Kay (Skype)
 5. Dynamische Modelle: Florian sein Sequenzdiagramm (für Präsentation), weitere?!?  
-6. Gloassar: UML, LibGDX, Klassendiagramm, Entwurfsmuster, ID...(Farid)
+6. Gloassar: UML, LibGDX, Klassendiagramm, Entwurfsmuster, ID, Android, JSON, XML...(Farid)
 7. Anhang: Diagramme nach Package sortiert
 
 x. gestrichene Wunschkriterien? (ACHTUNG: Punkt 6. wurde entfernt und war vorher Implementierungsplan, wenn also die Wunschkriterien etc. noch erwähnt werden, bitte diesen Punkt vor Glossar stellen)
