@@ -7,7 +7,7 @@ Offen sind ua. noch:
 * Dialogs (ua. Pause-Dialog)
 
 Tragt eure Namen entsprechend daneben ein (man kann auch was zusammen machen).  
-Fallen euch noch weitere Sachen ein ?
+Fallen euch noch weitere Sachen ein ?  
 Soll ich noch was am vorhandenen Plan ändern ?
 
 **Ich brauch eure Einteilung für die dritte Woche sehr schnell, da ich den Plan morgen Mittag abschicken sollte.**
