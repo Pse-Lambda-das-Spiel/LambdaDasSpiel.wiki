@@ -2,7 +2,7 @@ Ich habe mal unseren besprochenen Implementierungsplan commitet.
 In der dritten Woche sind dabei noch einige Lücken bei fast allen (Florian hat mehr als genug).
 
 Offen sind ua. noch:
-* Animationen
+* Animationen(Farid)
 * Musik & Soundeffekte
 * Dialogs (ua. Pause-Dialog) (Kai)
 
