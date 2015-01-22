@@ -10,4 +10,5 @@ Tragt eure Namen entsprechend daneben ein (man kann auch was zusammen machen).
 Fallen euch noch weitere Sachen ein ?  
 Soll ich noch was am vorhandenen Plan ändern ?
 
-**Ich brauch eure Einteilung für die dritte Woche sehr schnell, da ich den Plan morgen Mittag abschicken sollte.**
+**UPDATE:  
+Ich hab jetzt den Implementierungsplan aktualisiert, schaut euch ihn möglichst bald an und schreibt hier was ich evtl. noch ändern sollte. Leider wird das mit dem kritischen Pfad nicht ganz optimal angezeigt.**
