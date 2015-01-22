@@ -3,7 +3,6 @@ In der dritten Woche sind dabei noch einige Lücken bei fast allen (Florian hat 
 
 Offen sind ua. noch:
 * Animationen(Farid)
-* Musik & Soundeffekte
 * Dialogs (ua. Pause-Dialog) (Kai)
 
 Tragt eure Namen entsprechend daneben ein (man kann auch was zusammen machen).  
