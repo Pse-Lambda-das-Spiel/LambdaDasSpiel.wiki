@@ -7,3 +7,4 @@
 * // Kommentare innerhalb von komplexen Methoden
 * Fehlende Implementierungen mit // TODO anmerken, lässt sich auch in der IDE anzeigen
 * Alle Variablen kleingeschrieben, für jedes neue Wort ein Großbuchstabe. Nur Konstanten alles großgeschrieben und Wörter mit _ getrennt
+* Ein Tab = 4 Leerzeichen Einrückung
