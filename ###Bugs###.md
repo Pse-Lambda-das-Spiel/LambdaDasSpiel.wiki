@@ -1,0 +1,2 @@
+- Bei der Maske der Klammerung wird aktuell noch die Maske der Abstraktion angezeigt (Bug muss beim Editormodus liegen, da in der png, json und im Shop alles ordentlich geladen wird)
+- Farben sollte man richtig unterscheiden können (wenn schon zwei mal ähnlich, dann die eine Farbe hell und die andere dunkel (hellorange/dunkelorange)
