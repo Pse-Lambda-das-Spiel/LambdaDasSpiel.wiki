@@ -3,7 +3,7 @@ Wenn ein Bug behoben ist, dann bitten mit einem **(done)** kennzeichnen.
 Bitte löscht nach der Behebung des Bugs nicht den Eintrag, wir müssen das ja dokumentieren.
 
 - Bei der Maske der Klammerung wird aktuell noch die Maske der Abstraktion angezeigt (Bug muss beim Editormodus liegen, da in der png, json und im Shop alles ordentlich geladen wird) **(done)**
-- Farben sollte man richtig unterscheiden können (wenn schon zwei mal ähnlich, dann die eine Farbe hell und die andere dunkel (hellorange/dunkelorange) **(Robert)**
+- Farben sollte man richtig unterscheiden können (wenn schon zwei mal ähnlich, dann die eine Farbe hell und die andere dunkel (hellorange/dunkelorange) **(done)** (wenn jemand noch andere Farbtöne haben will dann kann er diese direkt als Hexstring in der colors.json eintragen)
 - Animationen müssen im ReduktionsVC noch eingebunden werden
 - Pro Level darf es nur eine bestimmte Menge an Spielementen in der Drag&Drop-Leiste geben **(done)** (wenn damit die Leveleinschränkungen auf benutzbare Toolbarelemente gemeint ist)
 - Es sollen nur die wirklich editierbaren Spielelemente vom Spielfeld entfernbar sein, und zum Entfernen sollen diese auch wirklich zum Rand des Bildschirms gezogen werden (zum 1. Teil: sicher, dass das so ist? schick mal ein Beispiel, damit ich es nachvollziehen kann. 2. Teil: Drag&Drop von Libgdx ist kacke und erlaubt nicht, dass man ein Element, das man per drag&drop auswählt, aus dem Baum entfernt und danach noch weiter dragged. Deshalb kann man jetzt nur Elemente sofort entfernen, wenn man dragged. Wenn ich noch Zeit und Lust habe, implementier ichs ganz neu.)
