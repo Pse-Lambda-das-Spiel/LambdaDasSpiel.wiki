@@ -16,6 +16,6 @@ Bitte löscht nach der Behebung des Bugs nicht den Eintrag, wir müssen das ja d
 - Beim Drücken auf den Reduktions-Button wird ja geprüft, ob der platzierte Lambdaterm gültig ist, falls nicht, dann soll auch eine Dialog mit entsprechenden Grund erscheinen
 - Alle Tutorial-Dialoge sollten möglichst gleich groß sein
 - Es soll möglich sein ,den Färbungsdialog durch Drücken irgendeiner Stelle im Spielbildschirm zu verlassen **(done)** (hab auch für Profileconfig- + Strategydialog. Sonst noch bei einem?)
-- Das StatisticModel soll seine Werte erhalten können (durch das Spielen der Level)
+- Das StatisticModel soll seine Werte erhalten können (durch das Spielen der Level) (Hab drag&drop neu geschrieben, deswegen sind da jetzt die statistik Sachen auch nicht mehr drin. Model Funktionalität sollte eh nicht in den VC geschrieben werden)
 - Disabled-Bilder im Skin für Buttons im Reduktionsmodus
 - Weiße Farbe ungültig im Term
