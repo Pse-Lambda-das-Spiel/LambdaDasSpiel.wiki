@@ -20,3 +20,4 @@ Bitte löscht nach der Behebung des Bugs nicht den Eintrag, wir müssen das ja d
 - Das StatisticModel soll seine Werte erhalten können (durch das Spielen der Level) (Hab drag&drop neu geschrieben, deswegen sind da jetzt die statistik Sachen auch nicht mehr drin. Model Funktionalität sollte eh nicht in den VC geschrieben werden)
 - Disabled-Bilder im Skin für Buttons im Reduktionsmodus
 - Weiße Farbe ungültig im Term
+- Wechselt die "???"
