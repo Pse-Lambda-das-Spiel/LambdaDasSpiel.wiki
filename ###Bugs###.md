@@ -24,3 +24,4 @@ Bitte löscht nach der Behebung des Bugs nicht den Eintrag, wir müssen das ja d
 - info im levelziel ob alphaäquivalenz oder farbgleichheit zählt und entsprechende Erklärung im Tutorial
 - Bei Levelstart ist es noch möglich Drag&Drop usw auszuführen, obwohl Dialoge gezeigt werden.
 - (Hängt vielleicht mit den oberen zusammen) Startet man ein Level neu (pause -> restart) und bricht einen der folgenden Dialoge mit einer Drag&Drop-Bewegung ab (nicht mit klick), funktionert die Drag&Drop-Leiste nicht mehr bzw. man bewegt immer den Term.
+- Levelabschlussdialog sandbox?
