@@ -4,7 +4,7 @@ Bitte löscht nach der Behebung des Bugs nicht den Eintrag, wir müssen das ja d
 
 - Bei der Maske der Klammerung wird aktuell noch die Maske der Abstraktion angezeigt (Bug muss beim Editormodus liegen, da in der png, json und im Shop alles ordentlich geladen wird) **(done)**
 - Farben sollte man richtig unterscheiden können (wenn schon zwei mal ähnlich, dann die eine Farbe hell und die andere dunkel (hellorange/dunkelorange) **(done)** (wenn jemand noch andere Farbtöne haben will dann kann er diese direkt als Hexstring in der colors.json eintragen)
-- Animationen müssen im ReduktionsVC noch eingebunden werden
+- Animationen müssen im ReduktionsVC noch eingebunden werden **(done)**
 - Pro Level darf es nur eine bestimmte Menge an Spielementen in der Drag&Drop-Leiste geben **(done)** (wenn damit die Leveleinschränkungen auf benutzbare Toolbarelemente gemeint ist)
 - Es sollen nur die wirklich editierbaren Spielelemente vom Spielfeld entfernbar sein, und zum Entfernen sollen diese auch wirklich zum Rand des Bildschirms gezogen werden **(done)**
 - Mehrmaliges Drücken der Vorwärts- und Rückwärtsschritt-Buttons bei der Reduktion soll nicht zum Absturz führen (Es muss feste Start- und Endzustände für die Terme geben, die nicht weiter rückwärts oder vorwärts reduzierbar sind) **(done)** (anscheinend sendet der Libgdx Button auch nen Click-Event, wenn er disabled ist und gedrückt wird)
@@ -19,7 +19,6 @@ Bitte löscht nach der Behebung des Bugs nicht den Eintrag, wir müssen das ja d
 - Es soll möglich sein ,den Färbungsdialog durch Drücken irgendeiner Stelle im Spielbildschirm zu verlassen **(done)** (hab auch für Profileconfig- + Strategydialog. Sonst noch bei einem?)
 - Das StatisticModel soll seine Werte erhalten können (durch das Spielen der Level) (Hab drag&drop neu geschrieben, deswegen sind da jetzt die statistik Sachen auch nicht mehr drin. Model Funktionalität sollte eh nicht in den VC geschrieben werden)
 - Disabled-Bilder im Skin für Buttons im Reduktionsmodus
-- Weiße Farbe ungültig im Term
 - Wechselt die "???"
 - ?-Button im Redmodus zeigt zu viel info an
 - info im levelziel ob alphaäquivalenz oder farbgleichheit zählt und entsprechende Erklärung im Tutorial
