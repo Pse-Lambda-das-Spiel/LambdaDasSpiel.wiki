@@ -21,3 +21,4 @@ Bitte löscht nach der Behebung des Bugs nicht den Eintrag, wir müssen das ja d
 - Disabled-Bilder im Skin für Buttons im Reduktionsmodus
 - Weiße Farbe ungültig im Term
 - Wechselt die "???"
+- ?-Button im Redmodus zeigt zu viel info an
