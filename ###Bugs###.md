@@ -28,4 +28,5 @@ Bitte löscht nach der Behebung des Bugs nicht den Eintrag, wir müssen das ja d
 -Vermutung: Level 10. Der Hinweis kann man nicht nachbauen, oder?
 - Levelabschlussdialog sandbox? **done** (Falls es noch ein extra Label oder Buttons gibt die bitte hinzufügen)
 - Es darf in der Sandbox nicht nach der Reduktion zu einem Vergleich mit einem nicht vorhandenen Zielterm kommen. **done**
-- Die Alpha-Konversion funktioniert noch nicht richtig (Wenn man zb. im Level 5 den einzufügenden weißen Edelstein in grün umfärbt, dann müsste es zu einer Alpha-Konversion bei der Auswertung kommen und der andere grüne Edelstein oben rechts müsste dann umgefärbt werden) 
+- Die Alpha-Konversion funktioniert noch nicht richtig (Wenn man zb. im Level 5 den einzufügenden weißen Edelstein in grün umfärbt, dann müsste es zu einer Alpha-Konversion bei der Auswertung kommen und der andere grüne Edelstein oben rechts müsste dann umgefärbt werden)
+- Falls sich im EditorVC auf dem Spielfeld keine Spielelemente befinden (leerer lambdaTerm, zB. in Sandbox möglich) und anschließend auf den Reduktionsbutton gedrückt wird, so kommt es zu einer NullpointerException (ausgelößt durch den IsValidVisitor)
