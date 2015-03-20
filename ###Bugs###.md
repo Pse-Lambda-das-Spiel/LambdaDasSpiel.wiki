@@ -23,5 +23,7 @@ Bitte löscht nach der Behebung des Bugs nicht den Eintrag, wir müssen das ja d
 - ?-Button im Redmodus zeigt zu viel info an
 - info im levelziel ob alphaäquivalenz oder farbgleichheit zählt und entsprechende Erklärung im Tutorial
 - Bei Levelstart ist es noch möglich Drag&Drop usw auszuführen, obwohl Dialoge gezeigt werden.
-- (Hängt vielleicht mit den oberen zusammen) Startet man ein Level neu (pause -> restart) und bricht einen der folgenden Dialoge mit einer Drag&Drop-Bewegung ab (nicht mit klick), funktionert die Drag&Drop-Leiste nicht mehr bzw. man bewegt immer den Term.
+- (Hängt vielleicht mit den oberen zusammen) Startet man ein Level neu (pause -> restart) und funktionert die Drag&Drop-Leiste nicht mehr bzw. man bewegt immer den Term.
+- Es lassen sich immernoch nichteditierbare Elemente entfernen. Beispiel Level 7. Klammer ganz links oben einfügen (Klammer verschwindet). Schaf an der gleichen Stelle einfügen.-> Jetzt hat man eine Klammer über allen Ausdrücken. Diese und alles darunter kann man mit Drag&Drop entfernen.
+-Vermutung: Level 10. Der Hinweis kann man nicht nachbauen, oder?
 - Levelabschlussdialog sandbox?
