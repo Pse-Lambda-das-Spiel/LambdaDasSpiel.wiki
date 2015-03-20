@@ -25,7 +25,7 @@ Bitte löscht nach der Behebung des Bugs nicht den Eintrag, wir müssen das ja d
 - Bei Levelstart ist es noch möglich Drag&Drop usw auszuführen, obwohl Dialoge gezeigt werden.
 - (Hängt vielleicht mit den oberen zusammen **-Nein, tut es nicht**) Startet man ein Level neu (pause -> restart) und funktionert die Drag&Drop-Leiste nicht mehr bzw. man bewegt immer den Term. **done** (der restart im PauseDialog hat die EditorVC.show() nicht aufgerufen und es wurde der InputMultiplexer nicht richitg gesetzt)
 - Es lassen sich immernoch nichteditierbare Elemente entfernen. Beispiel Level 7. Klammer ganz links oben einfügen (Klammer verschwindet). Schaf an der gleichen Stelle einfügen.-> Jetzt hat man eine Klammer über allen Ausdrücken. Diese und alles darunter kann man mit Drag&Drop entfernen.
--Vermutung: Level 10. Der Hinweis kann man nicht nachbauen, oder?
+- Vermutung: Level 10. Den Hinweis kann man nicht nachbauen, oder?
 - Levelabschlussdialog sandbox? **done** (Falls es noch ein extra Label oder Buttons gibt die bitte hinzufügen)
 - Es darf in der Sandbox nicht nach der Reduktion zu einem Vergleich mit einem nicht vorhandenen Zielterm kommen. **done**
 - Die Alpha-Konversion funktioniert noch nicht richtig (Wenn man zb. im Level 5 den einzufügenden weißen Edelstein in grün umfärbt, dann müsste es zu einer Alpha-Konversion bei der Auswertung kommen und der andere grüne Edelstein oben rechts müsste dann umgefärbt werden)
