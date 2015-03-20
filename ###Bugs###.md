@@ -27,4 +27,5 @@ Bitte löscht nach der Behebung des Bugs nicht den Eintrag, wir müssen das ja d
 - Es lassen sich immernoch nichteditierbare Elemente entfernen. Beispiel Level 7. Klammer ganz links oben einfügen (Klammer verschwindet). Schaf an der gleichen Stelle einfügen.-> Jetzt hat man eine Klammer über allen Ausdrücken. Diese und alles darunter kann man mit Drag&Drop entfernen.
 -Vermutung: Level 10. Der Hinweis kann man nicht nachbauen, oder?
 - Levelabschlussdialog sandbox?
-- Es darf in der Sandbox nicht nach der Reduktion zu einem Vergleich mit einem nicht vorhandenen Zielterm kommen.
+- Es darf in der Sandbox nicht nach der Reduktion zu einem Vergleich mit einem nicht vorhandenen Zielterm kommen.-
+- Die Alpha-Konversion funktioniert noch nicht richtig (Wenn man zb. im Level 5 den einzufügenden weißen Edelstein in grün umfärbt, dann müsste es zu einer Alpha-Konversion bei der Auswertung kommen und der andere grüne Edelstein oben rechts müsste dann umgefärbt werden) 
