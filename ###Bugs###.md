@@ -22,3 +22,4 @@ Bitte löscht nach der Behebung des Bugs nicht den Eintrag, wir müssen das ja d
 - Weiße Farbe ungültig im Term
 - Wechselt die "???"
 - ?-Button im Redmodus zeigt zu viel info an
+- info im levelziel ob alphaäquivalenz oder farbgleichheit zählt und entsprechende Erklärung im Tutorial
