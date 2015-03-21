@@ -1,7 +1,7 @@
 Holt euch FindBugs (z.B. als Eclipse Plugin) oder ähnliches (das auch im Testberich angeben)
 und lasst das übers core Projekt laufen. Zeigt vielleicht ein paar interessante Sachen an. (z.B. hat ShopItemModel ein ShopModel Attribut, das (anscheinend) nie benutzt wird.)
 
-Wir brauchen auch eine einheitliche Checkstyle-Version. Hat jemand irgendwelce Ideen ? (Die SWT-Checkstyle ist oft nict so optimal, die standard Checkstyle erst recht nicht)
+Wir brauchen auch eine einheitliche Checkstyle-Version. Dafür hab ich mal im Qualitätssicherungs-Verzeichnis die checkstyle.xml von SWT1 commitet, dort hab ich den Eintrag für Final-classes deaktiviert, damit Singleton-Klassen nicht falsch angezeigt werden (Vergisst dann aber nicht das final bei den utility-Klassen zu setzen)
 
 Wenn an der Behebung eines Bugs gearbeitet wird, dann tragt bitte euren Namen hinter dem jeweiligen Bug ein.
 Wenn ein Bug behoben ist, dann bitten mit einem **(done)** kennzeichnen.
