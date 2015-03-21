@@ -32,4 +32,4 @@ Bitte löscht nach der Behebung des Bugs nicht den Eintrag, wir müssen das ja d
 - Falls sich im EditorVC auf dem Spielfeld keine Spielelemente befinden (leerer lambdaTerm, zB. in Sandbox möglich) und anschließend auf den Reduktionsbutton gedrückt wird, so kommt es zu einer NullpointerException (ausgelößt durch den IsValidVisitor) **done**
 - Pausierung der Reduktion (mit anzeigen des Pausebuttons) fehlt
 - Nach einem Reduktionsschritt wird ein Lamm mit Zauberstab nicht zu einem ohne Zauberstab,es fehlt also diese Umwandlung und man muss dann noch sehen dass das Lamm ohne Zauberstab verschwindet, und dann soll das darunter erst nach ober rücken, generell sollen es nach diesen Vorgängen eine gewisse Zeitspanne geben in der nichts geschieht damit der Benutzer auch alles richtig mitbekommnt, es soll auch nicht sofort mit der nächsten Reduktionsanimation begonnen werden
-- Ein nicht terminierender Lambdaterm (zb. (Lx.xx)(Lx.xx)) wirft bei der Reduktion irgenwann eine NullPointerException (wegen debugChildren()) 
+- Ein nicht terminierender Lambdaterm (zb. (Lx.xx)(Lx.xx)) wirft bei der Reduktion irgenwann eine NullPointerException (wegen drawDebugChildren()) 
