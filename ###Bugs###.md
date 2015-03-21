@@ -33,3 +33,4 @@ Bitte löscht nach der Behebung des Bugs nicht den Eintrag, wir müssen das ja d
 - Nach einem Reduktionsschritt wird ein Lamm mit Zauberstab nicht zu einem ohne Zauberstab,es fehlt also diese Umwandlung und man muss dann noch sehen dass das Lamm ohne Zauberstab verschwindet, und dann soll das darunter erst nach ober rücken, generell sollen es nach diesen Vorgängen eine gewisse Zeitspanne geben in der nichts geschieht damit der Benutzer auch alles richtig mitbekommnt, es soll auch nicht sofort mit der nächsten Reduktionsanimation begonnen werden
 - Ein nicht terminierender Lambdaterm (zb. (Lx.xx)(Lx.xx)) wirft bei der Reduktion irgenwann eine NullPointerException (wegen drawDebugChildren()) 
 - Musikfiles eventuell noch auf gleiche Lautstärke bringen
+- Der validVisitor funktioniert bzgl. der Klammerung nicht richtig, zB. wird (zz) nicht als gültig erachtet beim Drücken auf den Reduktionsbutton
