@@ -22,14 +22,14 @@ Bitte löscht nach der Behebung des Bugs nicht den Eintrag, wir müssen das ja d
 - Beim Drücken auf den Reduktions-Button wird ja geprüft, ob der platzierte Lambdaterm gültig ist, falls nicht, dann soll auch eine Dialog mit entsprechenden Grund erscheinen
 - Alle Tutorial-Dialoge sollten möglichst gleich groß sein
 - Es soll möglich sein ,den Färbungsdialog durch Drücken irgendeiner Stelle im Spielbildschirm zu verlassen **(done)** (hab auch für Profileconfig- + Strategydialog. Sonst noch bei einem?)
-- Das StatisticModel soll seine Werte erhalten können (durch das Spielen der Level) (Hab drag&drop neu geschrieben, deswegen sind da jetzt die statistik Sachen auch nicht mehr drin. Model Funktionalität sollte eh nicht in den VC geschrieben werden)
+- Das StatisticModel soll seine Werte erhalten können (durch das Spielen der Level) (Hab drag&drop neu geschrieben, deswegen sind da jetzt die statistik Sachen auch nicht mehr drin. Model Funktionalität sollte eh nicht in den VC geschrieben werden)...................................................................
 - Disabled-Bilder im Skin für Buttons im Reduktionsmodus
 - Wechselt die "???"
 - ?-Button im Redmodus zeigt zu viel info an
 - info im levelziel ob alphaäquivalenz oder farbgleichheit zählt und entsprechende Erklärung im Tutorial
 - Bei Levelstart ist es noch möglich Drag&Drop usw auszuführen, obwohl Dialoge gezeigt werden.
 - (Hängt vielleicht mit den oberen zusammen **-Nein, tut es nicht**) Startet man ein Level neu (pause -> restart) und funktionert die Drag&Drop-Leiste nicht mehr bzw. man bewegt immer den Term. **done** (der restart im PauseDialog hat die EditorVC.show() nicht aufgerufen und es wurde der InputMultiplexer nicht richitg gesetzt)
-- Es lassen sich immernoch nichteditierbare Elemente entfernen. Beispiel Level 7. Klammer ganz links oben einfügen (Klammer verschwindet). Schaf an der gleichen Stelle einfügen.-> Jetzt hat man eine Klammer über allen Ausdrücken. Diese und alles darunter kann man mit Drag&Drop entfernen.
+- Es lassen sich immernoch nichteditierbare Elemente entfernen. Beispiel Level 7. Klammer ganz links oben einfügen (Klammer verschwindet). Schaf an der gleichen Stelle einfügen.-> Jetzt hat man eine Klammer über allen Ausdrücken. Diese und alles darunter kann man mit Drag&Drop entfernen. (**done** gibt jetzt explizite Klammerungen)
 - Vermutung: Level 10. Den Hinweis kann man nicht nachbauen, oder?
 - Levelabschlussdialog sandbox? **done** (Falls es noch ein extra Label oder Buttons gibt die bitte hinzufügen)
 - Es darf in der Sandbox nicht nach der Reduktion zu einem Vergleich mit einem nicht vorhandenen Zielterm kommen. **done**
