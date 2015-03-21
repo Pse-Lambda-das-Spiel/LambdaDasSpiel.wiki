@@ -34,3 +34,4 @@ Bitte löscht nach der Behebung des Bugs nicht den Eintrag, wir müssen das ja d
 - Ein nicht terminierender Lambdaterm (zb. (Lx.xx)(Lx.xx)) wirft bei der Reduktion irgenwann eine NullPointerException (wegen drawDebugChildren()) 
 - Musikfiles eventuell noch auf gleiche Lautstärke bringen
 - Der validVisitor funktioniert bzgl. der Klammerung nicht richtig, zB. wird (zz) nicht als gültig erachtet beim Drücken auf den Reduktionsbutton (ist glaub sogar bei jeder Klammer, die man selber einfügt. Nicht editierbare/vom Level vorgegebene funktionieren)
+- Shop wechselt die Sprache nicht. **done**
