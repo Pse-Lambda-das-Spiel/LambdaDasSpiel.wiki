@@ -1,6 +1,8 @@
 Holt euch FindBugs (z.B. als Eclipse Plugin) oder ähnliches (das auch im Testberich angeben)
 und lasst das übers core Projekt laufen. Zeigt vielleicht ein paar interessante Sachen an. (z.B. hat ShopItemModel ein ShopModel Attribut, das (anscheinend) nie benutzt wird.)
 
+Wir brauchen auch eine einheitliche Checkstyle-Version. Hat jemand irgendwelce Ideen ? (Die SWT-Checkstyle ist oft nict so optimal, die standard Checkstyle erst recht nicht)
+
 Wenn an der Behebung eines Bugs gearbeitet wird, dann tragt bitte euren Namen hinter dem jeweiligen Bug ein.
 Wenn ein Bug behoben ist, dann bitten mit einem **(done)** kennzeichnen.
 Bitte löscht nach der Behebung des Bugs nicht den Eintrag, wir müssen das ja dokumentieren.
