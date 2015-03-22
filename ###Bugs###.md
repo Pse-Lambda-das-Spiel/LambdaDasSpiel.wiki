@@ -40,3 +40,4 @@ Bitte löscht nach der Behebung des Bugs nicht den Eintrag, wir müssen das ja d
 - Musikfiles eventuell noch auf gleiche Lautstärke bringen
 - Der validVisitor funktioniert bzgl. der Klammerung nicht richtig, zB. wird (zz) nicht als gültig erachtet beim Drücken auf den Reduktionsbutton (ist glaub sogar bei jeder Klammer, die man selber einfügt. Nicht editierbare/vom Level vorgegebene funktionieren)
 - Shop wechselt die Sprache nicht. **done**
+- Die Buttons in der Reduktionsleiste im ReduktionsVC lassen sich nicht mehr drücken, nachdem einer von Ihnen gedrückt wurde
