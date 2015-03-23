@@ -25,9 +25,9 @@ Bitte löscht nach der Behebung des Bugs nicht den Eintrag, wir müssen das ja d
 - Das StatisticModel soll seine Werte erhalten können (durch das Spielen der Level) (Hab drag&drop neu geschrieben, deswegen sind da jetzt die statistik Sachen auch nicht mehr drin. Model Funktionalität sollte eh nicht in den VC geschrieben werden)...................................................................
 - Disabled-Bilder im Skin für Buttons im Reduktionsmodus
 - Wechselt die "???"
-- ?-Button im Redmodus zeigt zu viel info an
+- ?-Button im Redmodus zeigt zu viel info an **(done)**
 - info im levelziel ob alphaäquivalenz oder farbgleichheit zählt und entsprechende Erklärung im Tutorial
-- Bei Levelstart ist es noch möglich Drag&Drop usw auszuführen, obwohl Dialoge gezeigt werden.
+- Es möglich Drag&Drop usw auszuführen, obwohl Dialoge gezeigt werden. (eigentlich egal)
 - (Hängt vielleicht mit den oberen zusammen **-Nein, tut es nicht**) Startet man ein Level neu (pause -> restart) und funktionert die Drag&Drop-Leiste nicht mehr bzw. man bewegt immer den Term. **done** (der restart im PauseDialog hat die EditorVC.show() nicht aufgerufen und es wurde der InputMultiplexer nicht richitg gesetzt)
 - Es lassen sich immernoch nichteditierbare Elemente entfernen. Beispiel Level 7. Klammer ganz links oben einfügen (Klammer verschwindet). Schaf an der gleichen Stelle einfügen.-> Jetzt hat man eine Klammer über allen Ausdrücken. Diese und alles darunter kann man mit Drag&Drop entfernen. (**done** gibt jetzt explizite Klammerungen)
 - Vermutung: Level 10. Den Hinweis kann man nicht nachbauen, oder?
