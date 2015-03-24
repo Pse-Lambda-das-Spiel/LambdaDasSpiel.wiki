@@ -42,3 +42,4 @@ Bitte löscht nach der Behebung des Bugs nicht den Eintrag, wir müssen das ja d
 - Shop wechselt die Sprache nicht. **done**
 - Die Buttons in der Reduktionsleiste im ReduktionsVC lassen sich nicht mehr drücken, nachdem einer von Ihnen gedrückt wurde **done**
 - Editormodus: Per Rechtsklick während einer Drag&Drop Bewegung kann man ein Spielelement einfach auf dem Bildschirm platzieren. Das kann man dann nicht mehr auswählen und geht auch nicht mehr (zwischen Levels) weg^^ (**doch nicht** war vielleicht irgendein Spezialfall, wo ich mit den Dialogen rumgepfuscht hab. Momentan bekomm ich es nicht mehr hin, den Bug zu replizieren. War also vllt meine Schuld) --- hatte es in einem von den letzten Commits gefixt. **done**
+- Manchmal werden Reduktionsschritte nicht ausgeführt. (Ich schick Florian an Bild/Szenario dazu)
