@@ -19,7 +19,7 @@ Bitte löscht nach der Behebung des Bugs nicht den Eintrag, wir müssen das ja d
 - Je nachdem ob es Standardmodus ist oder nicht soll im Zieldialog unter dem Lambdaterm ein für den Spielmodus kennzeichnendes Label angezeigt werden (sowas wie _Was kommt dabei raus ?_ und _Was braucht man dafür?_) **(done)**
 - Falls es in einem Level keinen Hint gibt, dann soll das im Hint-Dialog durch ein Label beschrieben sein  (sieht aber scheiße aus^^) **done** (sollte jetzt gehen sorry.)
 - Falls es in einem Level keinen Ziel gibt, dann soll das im Ziel-Dialog durch ein Label beschrieben sein (oder Sonderbehandlung für Sandbox) (man sollte vielleicht eher ziel (vllt auch hint) gar nicht anzeigen lassen. Nur dann einen HelpDialog, indem irgendwas so im Sinne von "Mach was du willst" steht)
-- Beim Drücken auf den Reduktions-Button wird ja geprüft, ob der platzierte Lambdaterm gültig ist, falls nicht, dann soll auch eine Dialog mit entsprechenden Grund erscheinen
+- Beim Drücken auf den Reduktions-Button wird ja geprüft, ob der platzierte Lambdaterm gültig ist, falls nicht, dann soll auch eine Dialog mit entsprechenden Grund erscheinen **(done)**
 - Alle Tutorial-Dialoge sollten möglichst gleich groß sein
 - Es soll möglich sein ,den Färbungsdialog durch Drücken irgendeiner Stelle im Spielbildschirm zu verlassen **(done)** (hab auch für Profileconfig- + Strategydialog. Sonst noch bei einem?)
 - Das StatisticModel soll seine Werte erhalten können (durch das Spielen der Level) (Hab drag&drop neu geschrieben, deswegen sind da jetzt die statistik Sachen auch nicht mehr drin. Model Funktionalität sollte eh nicht in den VC geschrieben werden)...................................................................
