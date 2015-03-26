@@ -5,3 +5,5 @@ Ok wer macht was ?
 - tools (kay)
 - globale Testfälle/Systemtests (Kai)
 - Einleitung (Kai)
+- Bugs in Editormodus und Reduktionsmodus(Robert
+- Änderungen am Pflichtenheft (Robert)
