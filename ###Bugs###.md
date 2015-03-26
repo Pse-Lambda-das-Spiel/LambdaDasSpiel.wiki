@@ -22,7 +22,7 @@ Bitte löscht nach der Behebung des Bugs nicht den Eintrag, wir müssen das ja d
 - Beim Drücken auf den Reduktions-Button wird ja geprüft, ob der platzierte Lambdaterm gültig ist, falls nicht, dann soll auch eine Dialog mit entsprechenden Grund erscheinen **(done)**
 - Alle Tutorial-Dialoge sollten möglichst gleich groß sein
 - Es soll möglich sein ,den Färbungsdialog durch Drücken irgendeiner Stelle im Spielbildschirm zu verlassen **(done)** (hab auch für Profileconfig- + Strategydialog. Sonst noch bei einem?)
-- Das StatisticModel soll seine Werte erhalten können (durch das Spielen der Level) (Hab drag&drop neu geschrieben, deswegen sind da jetzt die statistik Sachen auch nicht mehr drin. Model Funktionalität sollte eh nicht in den VC geschrieben werden)...................................................................
+- Das StatisticModel soll seine Werte erhalten können (durch das Spielen der Level) (Hab drag&drop neu geschrieben, deswegen sind da jetzt die statistik Sachen auch nicht mehr drin. Model Funktionalität sollte eh nicht in den VC geschrieben werden)**(done)**
 - Disabled-Bilder im Skin für Buttons im Reduktionsmodus
 - Wechselt die "???"
 - ?-Button im Redmodus zeigt zu viel info an **(done)**
@@ -35,10 +35,8 @@ Bitte löscht nach der Behebung des Bugs nicht den Eintrag, wir müssen das ja d
 - Falls sich im EditorVC auf dem Spielfeld keine Spielelemente befinden (leerer lambdaTerm, zB. in Sandbox möglich) und anschließend auf den Reduktionsbutton gedrückt wird, so kommt es zu einer NullpointerException (ausgelößt durch den IsValidVisitor) **done**
 - Pausierung der Reduktion (mit anzeigen des Pausebuttons) fehlt **done**
 - Nach einem Reduktionsschritt wird ein Lamm mit Zauberstab nicht zu einem ohne Zauberstab,es fehlt also diese Umwandlung und man muss dann noch sehen dass das Lamm ohne Zauberstab verschwindet, und dann soll das darunter erst nach ober rücken, generell sollen es nach diesen Vorgängen eine gewisse Zeitspanne geben in der nichts geschieht damit der Benutzer auch alles richtig mitbekommnt, es soll auch nicht sofort mit der nächsten Reduktionsanimation begonnen werden
-- Ein nicht terminierender Lambdaterm (zb. (Lx.xx)(Lx.xx)) wirft bei der Reduktion irgenwann eine NullPointerException (wegen drawDebugChildren()) 
 - Musikfiles eventuell noch auf gleiche Lautstärke bringen **(done)** (wobei manche Sachen immernoch zu laut/leise wirken nur halt nicht so stark wie vorher)
 - Der validVisitor funktioniert bzgl. der Klammerung nicht richtig, zB. wird (zz) nicht als gültig erachtet beim Drücken auf den Reduktionsbutton (ist glaub sogar bei jeder Klammer, die man selber einfügt. Nicht editierbare/vom Level vorgegebene funktionieren)
 - Shop wechselt die Sprache nicht. **done**
 - Die Buttons in der Reduktionsleiste im ReduktionsVC lassen sich nicht mehr drücken, nachdem einer von Ihnen gedrückt wurde **done**
 - Editormodus: Per Rechtsklick während einer Drag&Drop Bewegung kann man ein Spielelement einfach auf dem Bildschirm platzieren. Das kann man dann nicht mehr auswählen und geht auch nicht mehr (zwischen Levels) weg^^ (**doch nicht** war vielleicht irgendein Spezialfall, wo ich mit den Dialogen rumgepfuscht hab. Momentan bekomm ich es nicht mehr hin, den Bug zu replizieren. War also vllt meine Schuld) --- hatte es in einem von den letzten Commits gefixt. **done**
-- Manchmal werden Reduktionsschritte nicht ausgeführt. (Stimmt doch, war nur zu blöd.)
