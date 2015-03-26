@@ -4,3 +4,4 @@ Ok wer macht was ?
 - Jeder macht seine gefixten Bugs und Verbesserungen rein
 - tools (kay)
 - globale Testfälle/Systemtests (Kai)
+- Einleitung (Kai)
