@@ -1,0 +1,4 @@
+- Nicht-Standardmodus vebessern (es reduziert zurzeit nicht wenn man auf play drückt)
+- Es soll auf die levelspezifische maximal Anzahl an Reduktionsschritte überprüft werden, und Bei Überschreiten soll die Reduktion abgebrochen werden und ein entsprechender Dialog erscheinen,
+- Die Animations-Sequenz soll um eine Lamm ohne Zauberstab erweitert werden, also nach den zwei Cloud animationen (nachdem der neue Term eingefügt wurde) und bevor das Lamm das soeben gezaubert hat verschwindet soll zaubernde Lamm durch ein weißes Lamm ohne Zauberstab ersetzt werden und kann dann verschwinden
+- der Bug dass während die Dialoge im EditorVC geöffnet sind immer noch Drag&Drop möglich ist soll behoben werden (mit irgend einer boolean ?)
