@@ -3,4 +3,4 @@
 - Die Animations-Sequenz soll um eine Lamm ohne Zauberstab erweitert werden, also nach den zwei Cloud animationen (nachdem der neue Term eingefügt wurde) und bevor das Lamm das soeben gezaubert hat verschwindet soll zaubernde Lamm durch ein weißes Lamm ohne Zauberstab ersetzt werden und kann dann verschwinden
 - der Bug dass während die Dialoge im EditorVC geöffnet sind immer noch Drag&Drop möglich ist soll behoben werden (mit irgend einer boolean ?)
 - Die Größe der Spielelemente soll abhängig von den Maßen der stage sein und kein Konstanter Wert (gilt für alle gui elemente)
-- Ich überarbeite auch noch das Zeug mit den Profilnamen (nur A-Z,a-z und so) (Kai)
+- Ich überarbeite auch noch das Zeug mit den Profilnamen (nur A-Z,a-z und so) (Kai) **done** testet das aber noch. Da der Profilname, der vom Ordner ist, kann man keine Profile haben, die sich nur in Groß/Kleinschreibung unterscheiden. Momentan alle erlaubten Zeichen im Name a-z A-Z 0-9 und space (aber nicht am Anfang oder Ende).
