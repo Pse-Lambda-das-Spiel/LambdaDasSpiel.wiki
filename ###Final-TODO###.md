@@ -5,4 +5,4 @@
 - Die Größe der Spielelemente soll abhängig von den Maßen der stage sein und kein Konstanter Wert (gilt für alle gui elemente)
 - Ich überarbeite auch noch das Zeug mit den Profilnamen (nur A-Z,a-z und so) (Kai) **done** Ich hab jetzt auch noch Sonderzeichen hinzugefügt. Testet das mal. Aber bei meinem Laptop z.B. schreib ich ein é indem ich als erst ´ und dann e hinschreib. Das ´ kommt aber bei LibGDX gar nicht erst an. Also auch ohne den TextFilter auf dem TextField. Keine Ahnung warum. **- also bei mir funktioniert es**
 - Fix die Tutorialbilder für Apha-Konversion1 und 2 (Dunklerer Braunton und bei der Alpha-Konversion2 soll es statt einem grünen Edelstein ein grünes Lamm mit Edelstein sein)
-- Sounds für alle Buttons und so einfügen.
+- Sounds für alle Buttons und so einfügen. **done** (Hoffentlich hab ich es nirgendwo vergessen)
