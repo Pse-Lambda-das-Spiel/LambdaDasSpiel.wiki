@@ -1,8 +1,8 @@
-- Nicht-Standardmodus verbessern (es reduziert zurzeit nicht wenn man auf play drückt)
-- Es soll auf die levelspezifische maximal Anzahl an Reduktionsschritte überprüft werden, und Bei Überschreiten soll die Reduktion abgebrochen werden und ein entsprechender Dialog erscheinen,
-- Die Animations-Sequenz soll um eine Lamm ohne Zauberstab erweitert werden, also nach den zwei Cloud animationen (nachdem der neue Term eingefügt wurde) und bevor das Lamm das soeben gezaubert hat verschwindet soll zaubernde Lamm durch ein weißes Lamm ohne Zauberstab ersetzt werden und kann dann verschwinden
+- Nicht-Standardmodus verbessern (es reduziert zurzeit nicht wenn man auf play drückt) **done**
+- Es soll auf die levelspezifische maximal Anzahl an Reduktionsschritte überprüft werden, und Bei Überschreiten soll die Reduktion abgebrochen werden und ein entsprechender Dialog erscheinen, **done**
+- Die Animations-Sequenz soll um eine Lamm ohne Zauberstab erweitert werden, also nach den zwei Cloud animationen (nachdem der neue Term eingefügt wurde) und bevor das Lamm das soeben gezaubert hat verschwindet soll zaubernde Lamm durch ein weißes Lamm ohne Zauberstab ersetzt werden und kann dann verschwinden **done**
 - der Bug dass während die Dialoge im EditorVC geöffnet sind immer noch Drag&Drop möglich ist soll behoben werden (mit irgend einer boolean ?)
-- Die Größe der Spielelemente soll abhängig von den Maßen der stage sein und kein Konstanter Wert (gilt für alle gui elemente)
+- Die Größe der Spielelemente soll abhängig von den Maßen der stage sein und kein Konstanter Wert (gilt für alle gui elemente) **done**
 - Ich überarbeite auch noch das Zeug mit den Profilnamen (nur A-Z,a-z und so) (Kai) **done** Ich hab jetzt auch noch Sonderzeichen hinzugefügt. Testet das mal. Aber bei meinem Laptop z.B. schreib ich ein é indem ich als erst ´ und dann e hinschreib. Das ´ kommt aber bei LibGDX gar nicht erst an. Also auch ohne den TextFilter auf dem TextField. Keine Ahnung warum. **- also bei mir funktioniert es**
 - Fix die Tutorialbilder für Apha-Konversion1 und 2 (Dunklerer Braunton und bei der Alpha-Konversion2 soll es statt einem grünen Edelstein ein grünes Lamm mit Edelstein sein)
 - Sounds für alle Buttons und so einfügen. **done** (Hoffentlich hab ich es nirgendwo vergessen)
