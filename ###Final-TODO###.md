@@ -7,4 +7,4 @@
 - Fix die Tutorialbilder für Apha-Konversion1 und 2 (Dunklerer Braunton und bei der Alpha-Konversion2 soll es statt einem grünen Edelstein ein grünes Lamm mit Edelstein sein)
 - Sounds für alle Buttons und so einfügen. **done** (Hoffentlich hab ich es nirgendwo vergessen)
 - Mit langen Namen sieht das Hauptmenu noch irgendwie nicht so optimal aus. z.B. 20 mal ein großes W als Name. Man könnte die Anzeige im Hauptmenü ändern oder evtl. einfach auch im ProfileManager die MAX_NAME_LENGTH verringern.
-- Wenn man während der Reduktions auf ein Spielelement klickt gibt es ne NullPointer Exception (versucht den Färbdialog aufzurufen)
+- Wenn man während der Reduktions auf ein Spielelement klickt gibt es ne NullPointer Exception (versucht den Färbdialog aufzurufen), ist auch generell im ReduktionsVC so, also auch vor der Reduktion
