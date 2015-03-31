@@ -34,4 +34,6 @@
 
 ________
 
-** Die Scheiße mit dem Kuchen und Ei kann man auch weglassen :D **
+**Die Scheiße mit dem Kuchen und Ei kann man auch weglassen :D**
+
+**ggf. Punkt 3 und 4 tauschen?**
