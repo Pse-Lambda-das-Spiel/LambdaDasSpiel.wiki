@@ -8,6 +8,6 @@
 - Sounds für alle Buttons und so einfügen. **done** (Hoffentlich hab ich es nirgendwo vergessen)
 - Mit langen Namen sieht das Hauptmenu noch irgendwie nicht so optimal aus. z.B. 20 mal ein großes W als Name. Man könnte die Anzeige im Hauptmenü ändern oder evtl. einfach auch im ProfileManager die MAX_NAME_LENGTH verringern.
 - Wenn man während der Reduktions auf ein Spielelement klickt gibt es ne NullPointer Exception (versucht den Färbdialog aufzurufen), ist auch generell im ReduktionsVC so, also auch vor der Reduktion **done**
-- IllegalStateException. Wenn man während der automatischen Reduktion pausiert und dann noch vor dem Pausieren aus dem Level geht oder es neustartet und dann später ins ReduktionsVC geht, gibt es eine IllegalStateException. bei der Abfrage im reset von Red-Model, ob es die Exception wirft: if (!paused || busy || pauseRequested) ist paused = false, busy = true, pauseRequested = false **done**
-(Ist übrigens nicht nur beim Pausieren, sondern wenn man generell während der Animation abbricht)
+- IllegalStateException. Wenn man während der automatischen Reduktion pausiert und dann noch vor dem Pausieren aus dem Level geht oder es neustartet und dann später ins ReduktionsVC geht, gibt es eine IllegalStateException. bei der Abfrage im reset von Red-Model, ob es die Exception wirft: if (!paused || busy || pauseRequested) ist paused = false, busy = true, pauseRequested = false 
+(Ist übrigens nicht nur beim Pausieren, sondern wenn man generell während der Animation abbricht) **done**
 - Hab jetzt die Musik im Menü im Vergleich zu den anderen um einiges leiser gemacht. Die ging mir einfach richtig auf die Nerven^^. Falls jemand ein Problem damit hat, lad ich wieder das von vorher hoch. So ist die aber glaub erträglicher.
