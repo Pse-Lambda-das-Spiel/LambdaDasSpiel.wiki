@@ -37,3 +37,9 @@ ________
 **Die Scheiße mit dem Kuchen und Ei kann man auch weglassen :D**
 
 **ggf. Punkt 3 und 4 tauschen?**
+
+__________
+
+**Punkt 1 kurz fassen**
+**Punkt 2 rauswerfen bzw. mit der Live-Demo verschmelzen**
+**Statistik recherchieren (was Prof. Snelling fordert)**
