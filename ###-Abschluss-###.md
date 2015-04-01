@@ -41,5 +41,7 @@ ________
 __________
 
 **Punkt 1 kurz fassen**
+
 **Punkt 2 rauswerfen bzw. mit der Live-Demo verschmelzen**
+
 **Statistik recherchieren (was Prof. Snelling fordert)**
